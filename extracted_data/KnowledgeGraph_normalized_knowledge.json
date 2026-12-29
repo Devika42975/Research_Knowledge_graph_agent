@@ -1,0 +1,5097 @@
+{
+    "filename": "KnowledgeGraph.pdf",
+    "total_chunks": 30,
+    "processed_chunks": 30,
+    "entities": [
+        {
+            "name": "knowledge graph reasoning",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of mining logical rules from existing facts to infer new facts and improve knowledge graph completeness.",
+            "aliases": [
+                "Knowledge graph reasoning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "lsa",
+            "type": "METHOD",
+            "description": "A knowledge graph reasoning method based on LLM information enhancement and subgraph alignment.",
+            "aliases": [
+                "LSA"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "large language models",
+            "type": "ALGORITHM",
+            "description": "Used for generating textual descriptions of graph entities, relationships, and subgraphs to enhance graph information.",
+            "aliases": [
+                "Large language models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "three typical datasets",
+            "type": "DATASET",
+            "description": "The benchmark datasets used to evaluate the performance of the LSA method.",
+            "aliases": [
+                "Three typical datasets"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "link prediction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "A specific sub-task or application area for the proposed knowledge graph reasoning method.",
+            "aliases": [
+                "Link Prediction",
+                "Link prediction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "representation learning models",
+            "type": "METHOD",
+            "description": "Models that transform logical reasoning processes into semantic vector calculations based on distributed representations.",
+            "aliases": [
+                "Representation learning models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "transe",
+            "type": "ALGORITHM",
+            "description": "A representation learning model used for knowledge graph reasoning.",
+            "aliases": [
+                "TransE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "rotate",
+            "type": "ALGORITHM",
+            "description": "A representation learning model used for knowledge graph reasoning.",
+            "aliases": [
+                "RotatE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "distmult",
+            "type": "ALGORITHM",
+            "description": "A representation learning model used for knowledge graph reasoning.",
+            "aliases": [
+                "DistMult"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "rescal",
+            "type": "ALGORITHM",
+            "description": "A representation learning model used for knowledge graph reasoning.",
+            "aliases": [
+                "RESCAL"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph reasoning kgr",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of performing reasoning over Knowledge Graphs to infer new information.",
+            "aliases": [
+                "Knowledge Graph Reasoning (KGR)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "llm",
+            "type": "MODEL_COMPONENT",
+            "description": "Large Language Models used to generate textual descriptions of entities, relationships, and subgraphs for the KG.",
+            "aliases": [
+                "LLM"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "incomplete knowledge utilization",
+            "type": "LIMITATION",
+            "description": "Previous models ignore rich textual descriptive information, leading to incomplete knowledge extraction.",
+            "aliases": [
+                "Incomplete knowledge utilization"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "kgr",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Knowledge graph reasoning.",
+            "aliases": [
+                "KGR"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "kge",
+            "type": "MODEL_COMPONENT",
+            "description": "Knowledge graph embedding model enhanced by LLM features.",
+            "aliases": [
+                "KGE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "translational distance models",
+            "type": "METHOD",
+            "description": "KGR models that represent relationships as translations in a vector space.",
+            "aliases": [
+                "Translational Distance Models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "semantic matching models",
+            "type": "METHOD",
+            "description": "KGR models that measure similarity between entities and relations using scoring functions.",
+            "aliases": [
+                "Semantic Matching Models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "gnn-based models",
+            "type": "METHOD",
+            "description": "KGR models that aggregate information from neighboring entities and relations.",
+            "aliases": [
+                "GNN-Based Models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "reasoning performance",
+            "type": "METRIC",
+            "description": "The measure of accuracy and effectiveness of the KGR method.",
+            "aliases": [
+                "Reasoning Performance"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "rgcn",
+            "type": "ALGORITHM",
+            "description": "A GNN-based algorithm designed for multirelational data.",
+            "aliases": [
+                "RGCN"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "compgcn",
+            "type": "ALGORITHM",
+            "description": "A GNN-based algorithm designed for multirelational data.",
+            "aliases": [
+                "COMPGCN",
+                "CompGCN"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "kg representation learning models",
+            "type": "METHOD",
+            "description": "Existing approaches for learning representations of Knowledge Graphs.",
+            "aliases": [
+                "KG representation learning models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "llms",
+            "type": "MODEL_COMPONENT",
+            "description": "Large Language Models that existing KG models fail to integrate with.",
+            "aliases": [
+                "LLMs"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "lack of textual representation and llm integration",
+            "type": "LIMITATION",
+            "description": "Existing models overlook entity and relation text and do not integrate with state-of-the-art LLMs.",
+            "aliases": [
+                "Lack of textual representation and LLM integration"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "llm-assisted kgr",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The integration of Large Language Models with Knowledge Graph Reasoning models to enhance reasoning performance.",
+            "aliases": [
+                "LLM-assisted KGR"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "qa-gnn",
+            "type": "METHOD",
+            "description": "A method that leverages GNNs for question answering.",
+            "aliases": [
+                "QA-GNN"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "dragon",
+            "type": "METHOD",
+            "description": "A method that integrates GNNs with LLMs for improved reasoning.",
+            "aliases": [
+                "DRAGON"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "kd-cot",
+            "type": "METHOD",
+            "description": "A method using knowledge distillation to enhance reasoning performance.",
+            "aliases": [
+                "KD-CoT"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "nell-995",
+            "type": "DATASET",
+            "description": "A dense graph dataset used for evaluating reasoning performance.",
+            "aliases": [
+                "NELL-995"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "selfkg",
+            "type": "METHOD",
+            "description": "A self-supervised learning framework that mines topological patterns within graphs.",
+            "aliases": [
+                "SelfKG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "kgrec",
+            "type": "METHOD",
+            "description": "A self-supervised learning framework using multihop relational signals.",
+            "aliases": [
+                "KGRec"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "contrastive learning",
+            "type": "METHOD",
+            "description": "A technique for learning representations by optimizing the distance between positive and negative sample pairs.",
+            "aliases": [
+                "Contrastive Learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "contrastive learning cl",
+            "type": "ALGORITHM",
+            "description": "A self-supervised learning approach that optimizes an objective function to minimize distances between positive pairs and maximize distances between negative pairs.",
+            "aliases": [
+                "Contrastive Learning (CL)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "graph cl",
+            "type": "ALGORITHM",
+            "description": "An extension of contrastive learning applied to graph-based data to enhance representation learning of nodes, edges, and subgraphs.",
+            "aliases": [
+                "Graph CL"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "asymmetric strategy",
+            "type": "MODEL_COMPONENT",
+            "description": "A component of the LSA method that aligns representations of key subgraphs without requiring negative samples.",
+            "aliases": [
+                "Asymmetric strategy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "kge model",
+            "type": "MODEL_COMPONENT",
+            "description": "Knowledge Graph Embedding model into which enriched representations are integrated.",
+            "aliases": [
+                "KGE model"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "subgraph extraction",
+            "type": "METHOD",
+            "description": "The initial stage of LSA that focuses on local neighborhoods around head and tail entities.",
+            "aliases": [
+                "Subgraph Extraction",
+                "Subgraph extraction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "feature encoding",
+            "type": "METHOD",
+            "description": "The final stage of LSA that integrates textual and structural representations into the KGE model.",
+            "aliases": [
+                "Feature encoding"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "grail",
+            "type": "METHOD",
+            "description": "A baseline KGR method used as an inspiration for the subgraph extraction process in LSA.",
+            "aliases": [
+                "GraIL"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "alignment loss",
+            "type": "ALGORITHM",
+            "description": "A loss function used to optimize the process of ensuring coherence between textual and structural representations.",
+            "aliases": [
+                "Alignment Loss"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "kge baseline",
+            "type": "MODEL_COMPONENT",
+            "description": "A Knowledge Graph Embedding model that utilizes LLM-generated text as initialization features.",
+            "aliases": [
+                "KGE baseline"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "llm api",
+            "type": "ALGORITHM",
+            "description": "An interface used by LSA to generate semantic augmentations and textual descriptions for graph components.",
+            "aliases": [
+                "LLM API"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "semantic augmentation",
+            "type": "MODEL_COMPONENT",
+            "description": "The process of generating textual explanations for individual entities and relations using LLM APIs.",
+            "aliases": [
+                "Semantic augmentation"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "text description for key subgraphs",
+            "type": "MODEL_COMPONENT",
+            "description": "The process of restating fact triplets from a k-hop subgraph using LLM APIs.",
+            "aliases": [
+                "Text description for key subgraphs"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "confidence assessment method",
+            "type": "MODEL_COMPONENT",
+            "description": "A technique to address LLM hallucinations by calculating semantic similarity of repeated outputs and setting thresholds.",
+            "aliases": [
+                "Confidence Assessment Method",
+                "Confidence assessment method"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "hallucination",
+            "type": "LIMITATION",
+            "description": "The problem of unreliable output generation in large models.",
+            "aliases": [
+                "Hallucination"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "compgcn",
+            "type": "MODEL_ARCHITECTURE",
+            "description": "The base graph convolutional network architecture upon which the LSA method is built.",
+            "aliases": [
+                "CompGCN"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "alignment loss",
+            "type": "METRIC",
+            "description": "An objective function component using MSE to minimize the difference between structural and textual subgraph embeddings.",
+            "aliases": [
+                "Alignment loss"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "loverall",
+            "type": "METRIC",
+            "description": "The total optimization objective combining basic loss and alignment loss.",
+            "aliases": [
+                "Loverall"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph completion",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of predicting missing triplets in a knowledge graph.",
+            "aliases": [
+                "Knowledge Graph Completion"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "lsa",
+            "type": "MODEL",
+            "description": "A KG reasoning model based on information enhancement and subgraph alignment.",
+            "aliases": [
+                "LSA"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "fb15k-237",
+            "type": "DATASET",
+            "description": "A benchmark dataset for link prediction tasks derived from the Freebase knowledge base.",
+            "aliases": [
+                "FB15K-237",
+                "FB15k-237"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "wn18rr",
+            "type": "DATASET",
+            "description": "A benchmark dataset for link prediction tasks derived from the WordNet database.",
+            "aliases": [
+                "WN18RR"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "mrr",
+            "type": "METRIC",
+            "description": "Mean Reciprocal Rank used to evaluate link prediction performance.",
+            "aliases": [
+                "MRR"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "hitsn",
+            "type": "METRIC",
+            "description": "A metric used to measure the proportion of correct entities ranked in the top N.",
+            "aliases": [
+                "Hits@N"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "llm enhancement",
+            "type": "MODEL_COMPONENT",
+            "description": "Module providing information enhancement using LLM-generated features.",
+            "aliases": [
+                "LLM Enhancement"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "sa",
+            "type": "MODEL_COMPONENT",
+            "description": "Subgraph Alignment module for reasoning.",
+            "aliases": [
+                "SA"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "computational complexity",
+            "type": "METRIC",
+            "description": "Analyzed as O(Ek + Nfd) to demonstrate scalability.",
+            "aliases": [
+                "Computational complexity"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "complex",
+            "type": "ALGORITHM",
+            "description": "A model using complex vector embeddings to capture interactions in KG link prediction.",
+            "aliases": [
+                "ComplEX"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "conve",
+            "type": "ALGORITHM",
+            "description": "A model applying 2-D CNNs to learn multilayer entity embeddings.",
+            "aliases": [
+                "ConvE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "kbgat",
+            "type": "ALGORITHM",
+            "description": "An attention-based embedding model for relation prediction in KGs.",
+            "aliases": [
+                "KBGAT"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "kg construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of building knowledge graphs.",
+            "aliases": [
+                "KG construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "kg completion",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of inferring missing information in knowledge graphs.",
+            "aliases": [
+                "KG completion"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "relation prediction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of predicting missing links or relations between entities in a knowledge graph.",
+            "aliases": [
+                "Relation prediction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "node and relation attention mechanisms",
+            "type": "MODEL_COMPONENT",
+            "description": "Components used to dynamically weight neighbor information to optimize entity embeddings.",
+            "aliases": [
+                "Node and relation attention mechanisms"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "lsa",
+            "type": "ALGORITHM",
+            "description": "A model that learns vector representations for nodes and relations to achieve accurate relational reasoning and node representation learning.",
+            "aliases": [
+                "LSA"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "compgcn",
+            "type": "METHOD",
+            "description": "A KGE baseline model used for performance comparison.",
+            "aliases": [
+                "COMPGCN",
+                "CompGCN"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 25,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "hits1",
+            "type": "METRIC",
+            "description": "The proportion of correct entities ranked in the first position.",
+            "aliases": [
+                "Hits@1"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "hits3",
+            "type": "METRIC",
+            "description": "The proportion of correct entities ranked in the top three positions.",
+            "aliases": [
+                "Hits@3"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "hits10",
+            "type": "METRIC",
+            "description": "The proportion of correct entities ranked in the top ten positions.",
+            "aliases": [
+                "Hits@10"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "llm enhancement module",
+            "type": "MODEL_COMPONENT",
+            "description": "A submodule within LSA that leverages textual information.",
+            "aliases": [
+                "LLM enhancement module"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "sa module",
+            "type": "MODEL_COMPONENT",
+            "description": "A submodule within LSA contributing to inference performance.",
+            "aliases": [
+                "SA module"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "gs-kgc",
+            "type": "METHOD",
+            "description": "A baseline KG reasoning model used for comparison.",
+            "aliases": [
+                "GS-KGC"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "satkgc",
+            "type": "METHOD",
+            "description": "A baseline KG reasoning model used for comparison.",
+            "aliases": [
+                "SATKGC"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "gltw",
+            "type": "METHOD",
+            "description": "A baseline KG reasoning model used for comparison.",
+            "aliases": [
+                "GLTW"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "chatgpt",
+            "type": "MODEL_COMPONENT",
+            "description": "A large language model utilized by the LSA framework to generate textual descriptions.",
+            "aliases": [
+                "ChatGPT"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "deepseek",
+            "type": "MODEL_COMPONENT",
+            "description": "A large language model utilized by the LSA framework to generate textual descriptions.",
+            "aliases": [
+                "DeepSeek"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "prompt sensitivity",
+            "type": "LIMITATION",
+            "description": "The authors noted a lack of quantitative analysis on the actual impact of different prompts on model performance.",
+            "aliases": [
+                "Prompt sensitivity"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "k",
+            "type": "HYPERPARAMETER",
+            "description": "The key subgraph hop number parameter in LSA.",
+            "aliases": [
+                "k"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "alpha",
+            "type": "HYPERPARAMETER",
+            "description": "The tradeoff hyperparameter in LSA.",
+            "aliases": [
+                "alpha"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "k",
+            "type": "MODEL_COMPONENT",
+            "description": "The key subgraph neighborhood hop number hyperparameter.",
+            "aliases": [
+                "k"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "alpha",
+            "type": "MODEL_COMPONENT",
+            "description": "The tradeoff hyperparameter in the loss function.",
+            "aliases": [
+                "alpha"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "recall",
+            "type": "METRIC",
+            "description": "A performance metric used to evaluate the model.",
+            "aliases": [
+                "Recall"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "semantic noise",
+            "type": "LIMITATION",
+            "description": "The introduction of irrelevant data nodes when the subgraph neighborhood hop number k is too large.",
+            "aliases": [
+                "Semantic noise"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "convergence speed",
+            "type": "METRIC",
+            "description": "The rate at which the model loss decreases and reaches stability during training.",
+            "aliases": [
+                "Convergence Speed"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "transferability",
+            "type": "FUTURE_WORK",
+            "description": "Exploring the application of LSA modules to other baseline knowledge graph representation learning models.",
+            "aliases": [
+                "Transferability"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "multi-modal integration",
+            "type": "FUTURE_WORK",
+            "description": "Incorporating textual, visual, or temporal data to enhance reasoning performance.",
+            "aliases": [
+                "Multi-modal Integration"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "multi-llm integration",
+            "type": "FUTURE_WORK",
+            "description": "Reducing reliance on a single LLM by using complementary outputs from models like GPT-4 and Claude.",
+            "aliases": [
+                "Multi-LLM Integration",
+                "Multi-LLM integration"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                },
+                {
+                    "chunk_id": 24,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "multimodal knowledge graph reasoning",
+            "type": "FUTURE_WORK",
+            "description": "Extending the model to incorporate image information using pretrained vision models for richer entity and relation features.",
+            "aliases": [
+                "Multimodal knowledge graph reasoning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 24,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "kg reasoning based on information enhancement and subgraph alignment",
+            "type": "RESEARCH_PROBLEM",
+            "description": "A research area focused on improving knowledge graph reasoning capabilities.",
+            "aliases": [
+                "KG Reasoning based on information enhancement and subgraph alignment"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "position-aware relational transformer",
+            "type": "METHOD",
+            "description": "A knowledge graph embedding method using relational transformers.",
+            "aliases": [
+                "Position-aware relational transformer"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "transe",
+            "type": "METHOD",
+            "description": "Translating embeddings for modeling multi-relational data.",
+            "aliases": [
+                "TransE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "rotate",
+            "type": "METHOD",
+            "description": "Knowledge graph embedding by relational rotation in complex space.",
+            "aliases": [
+                "RotatE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "mgel",
+            "type": "METHOD",
+            "description": "Multigrained representation analysis and ensemble learning for text moderation.",
+            "aliases": [
+                "MGEL"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "large language models",
+            "type": "METHOD",
+            "description": "General purpose models assessed for their reasoning and evaluation capabilities.",
+            "aliases": [
+                "Large Language Models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "quaternion knowledge graph embeddings",
+            "type": "ALGORITHM",
+            "description": "Knowledge graph embedding method using quaternions.",
+            "aliases": [
+                "Quaternion knowledge graph embeddings"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "dual quaternion knowledge graph embeddings",
+            "type": "ALGORITHM",
+            "description": "Knowledge graph embedding method using dual quaternions.",
+            "aliases": [
+                "Dual quaternion knowledge graph embeddings"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "hierarchy-aware knowledge graph embeddings",
+            "type": "ALGORITHM",
+            "description": "Method for link prediction that incorporates hierarchy awareness.",
+            "aliases": [
+                "Hierarchy-aware knowledge graph embeddings"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "complex embeddings",
+            "type": "ALGORITHM",
+            "description": "Method for simple link prediction using complex numbers.",
+            "aliases": [
+                "Complex embeddings"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "convolutional 2d knowledge graph embeddings",
+            "type": "ALGORITHM",
+            "description": "Method using 2D convolutions for knowledge graph embeddings.",
+            "aliases": [
+                "Convolutional 2D knowledge graph embeddings"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "graph convolutional networks",
+            "type": "ALGORITHM",
+            "description": "Method for modeling relational data using graph convolutions.",
+            "aliases": [
+                "Graph convolutional networks"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "visionllm",
+            "type": "ALGORITHM",
+            "description": "A large language model acting as an open-ended decoder for vision-centric tasks.",
+            "aliases": [
+                "VisionLLM"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "mycrunchgpt",
+            "type": "ALGORITHM",
+            "description": "An LLM-assisted framework for scientific machine learning.",
+            "aliases": [
+                "MYCRUNCHGPT"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "urban generative intelligence ugi",
+            "type": "METHOD",
+            "description": "A foundational platform for agents in an embodied city environment.",
+            "aliases": [
+                "Urban generative intelligence (UGI)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "think-on-graph",
+            "type": "ALGORITHM",
+            "description": "A method for deep and responsible reasoning of LLMs on knowledge graphs.",
+            "aliases": [
+                "Think-on-graph"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "kg-llm",
+            "type": "ALGORITHM",
+            "description": "A knowledge graph large language model for link prediction.",
+            "aliases": [
+                "KG-LLM"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "qa-gnn",
+            "type": "ALGORITHM",
+            "description": "An approach for reasoning with language models and knowledge graphs for question answering.",
+            "aliases": [
+                "QA-GNN"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "selfkg",
+            "type": "ALGORITHM",
+            "description": "A self-supervised entity alignment method for knowledge graphs.",
+            "aliases": [
+                "SelfKG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "knowledgenavigator",
+            "type": "METHOD",
+            "description": "Leverages large language models for enhanced reasoning over knowledge graphs.",
+            "aliases": [
+                "KnowledgeNavigator"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "knowledge-driven cot",
+            "type": "METHOD",
+            "description": "An approach for exploring faithful reasoning in LLMs for knowledge-intensive question answering.",
+            "aliases": [
+                "Knowledge-driven CoT"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "cross-modal knowledge graph contrastive learning for machine learning method recommendation",
+            "type": "METHOD",
+            "description": "A contrastive learning method for recommending machine learning methods using knowledge graphs.",
+            "aliases": [
+                "Cross-modal knowledge graph contrastive learning for machine learning method recommendation"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "contrastive multi-modal knowledge graph representation learning",
+            "type": "METHOD",
+            "description": "A method for learning representations in multi-modal knowledge graphs using contrastive learning.",
+            "aliases": [
+                "Contrastive multi-modal knowledge graph representation learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "cline",
+            "type": "METHOD",
+            "description": "Contrastive learning with semantic negative examples for natural language understanding.",
+            "aliases": [
+                "CLINE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "sequence-to-sequence contrastive learning for text recognition",
+            "type": "METHOD",
+            "description": "A contrastive learning approach applied to sequence-to-sequence models for text recognition.",
+            "aliases": [
+                "Sequence-to-sequence contrastive learning for text recognition"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "fast semi-supervised learning with optimal bipartite graph",
+            "type": "METHOD",
+            "description": "A semi-supervised learning approach using optimal bipartite graphs for efficiency.",
+            "aliases": [
+                "Fast semi-supervised learning with optimal bipartite graph"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "learning deep representations by mutual information estimation and maximization",
+            "type": "METHOD",
+            "description": "A framework for learning deep representations by maximizing mutual information.",
+            "aliases": [
+                "Learning deep representations by mutual information estimation and maximization"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "merit",
+            "type": "ALGORITHM",
+            "description": "Meta-path guided contrastive learning for logical reasoning.",
+            "aliases": [
+                "MERIt"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "deep graph contrastive representation learning",
+            "type": "METHOD",
+            "description": "A framework for learning graph representations using contrastive learning.",
+            "aliases": [
+                "Deep graph contrastive representation learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "deep graph clustering via dual correlation reduction",
+            "type": "ALGORITHM",
+            "description": "A method for clustering graphs by reducing dual correlations.",
+            "aliases": [
+                "Deep graph clustering via dual correlation reduction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "simple contrastive graph clustering",
+            "type": "ALGORITHM",
+            "description": "A simplified approach to contrastive learning for graph clustering tasks.",
+            "aliases": [
+                "Simple contrastive graph clustering"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "graph barlow twins",
+            "type": "ALGORITHM",
+            "description": "A self-supervised representation learning framework for graphs.",
+            "aliases": [
+                "Graph Barlow Twins"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph contrastive learning for recommendation",
+            "type": "METHOD",
+            "description": "Applying contrastive learning to knowledge graphs for recommendation systems.",
+            "aliases": [
+                "Knowledge graph contrastive learning for recommendation"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "lightgcl",
+            "type": "ALGORITHM",
+            "description": "A simple and effective graph contrastive learning method for recommendation.",
+            "aliases": [
+                "LightGCL"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "deeppath",
+            "type": "ALGORITHM",
+            "description": "A reinforcement learning method for knowledge graph reasoning.",
+            "aliases": [
+                "DeepPath"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "kernel learning",
+            "type": "RESEARCH_PROBLEM",
+            "description": "A field of study concerning the learning of kernel functions.",
+            "aliases": [
+                "Kernel learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "multiview clustering",
+            "type": "RESEARCH_PROBLEM",
+            "description": "A clustering technique that integrates information from multiple data views.",
+            "aliases": [
+                "Multiview clustering"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "ke liang",
+            "type": "RESEARCHER",
+            "description": "Lecturer at NUDT with research interests in graph learning, knowledge representation, and multiview clustering.",
+            "aliases": [
+                "Ke Liang"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "xinwang liu",
+            "type": "RESEARCHER",
+            "description": "Professor at NUDT with research interests in kernel learning and unsupervised feature learning.",
+            "aliases": [
+                "Xinwang Liu"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "yuping lai",
+            "type": "RESEARCHER",
+            "description": "Associate Professor at Beijing University of Posts and Telecommunications with research interests in information security, machine learning, and data mining.",
+            "aliases": [
+                "Yuping Lai"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "multiview clustering",
+            "type": "RESEARCH_TOPIC",
+            "description": "A field of study involving the integration of information from multiple views or sources.",
+            "aliases": [
+                "Multiview clustering"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "name": "kernel learning",
+            "type": "RESEARCH_TOPIC",
+            "description": "A machine learning technique involving the use of kernel methods.",
+            "aliases": [
+                "Kernel learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "knowledge graph reasoning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is specifically designed to perform knowledge graph reasoning using LLM-enhanced features.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "ADDRESSES",
+            "target": "knowledge graph reasoning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is specifically designed to perform knowledge graph reasoning using LLM-enhanced features.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "large language models",
+            "source_type": "ALGORITHM",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "LSA utilizes LLMs to generate textual attributes for entities and subgraphs.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "large language models",
+            "source_type": "ALGORITHM",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "LSA utilizes LLMs to generate textual attributes for entities and subgraphs.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "large language models",
+            "source_type": "ALGORITHM",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "LSA utilizes LLMs to generate textual attributes for entities and subgraphs.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "large language models",
+            "source_type": "METHOD",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "LSA utilizes LLMs to generate textual attributes for entities and subgraphs.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "large language models",
+            "source_type": "METHOD",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "LSA utilizes LLMs to generate textual attributes for entities and subgraphs.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "large language models",
+            "source_type": "METHOD",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "LSA utilizes LLMs to generate textual attributes for entities and subgraphs.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "three typical datasets",
+            "target_type": "DATASET",
+            "description": "Performance of LSA is measured using these datasets.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "EVALUATED_ON",
+            "target": "three typical datasets",
+            "target_type": "DATASET",
+            "description": "Performance of LSA is measured using these datasets.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "three typical datasets",
+            "target_type": "DATASET",
+            "description": "Performance of LSA is measured using these datasets.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "representation learning models",
+            "source_type": "METHOD",
+            "relation": "USED_FOR",
+            "target": "knowledge graph reasoning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Representation learning models are widely used to perform knowledge graph reasoning tasks.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "transe",
+            "source_type": "ALGORITHM",
+            "relation": "INSTANCE_OF",
+            "target": "representation learning models",
+            "target_type": "METHOD",
+            "description": "TransE is a specific algorithm implementation of representation learning models.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "transe",
+            "source_type": "METHOD",
+            "relation": "INSTANCE_OF",
+            "target": "representation learning models",
+            "target_type": "METHOD",
+            "description": "TransE is a specific algorithm implementation of representation learning models.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "rotate",
+            "source_type": "ALGORITHM",
+            "relation": "INSTANCE_OF",
+            "target": "representation learning models",
+            "target_type": "METHOD",
+            "description": "RotatE is a specific algorithm implementation of representation learning models.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "rotate",
+            "source_type": "METHOD",
+            "relation": "INSTANCE_OF",
+            "target": "representation learning models",
+            "target_type": "METHOD",
+            "description": "RotatE is a specific algorithm implementation of representation learning models.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "distmult",
+            "source_type": "ALGORITHM",
+            "relation": "INSTANCE_OF",
+            "target": "representation learning models",
+            "target_type": "METHOD",
+            "description": "DistMult is a specific algorithm implementation of representation learning models.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "rescal",
+            "source_type": "ALGORITHM",
+            "relation": "INSTANCE_OF",
+            "target": "representation learning models",
+            "target_type": "METHOD",
+            "description": "RESCAL is a specific algorithm implementation of representation learning models.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "incomplete knowledge utilization",
+            "target_type": "LIMITATION",
+            "description": "LSA addresses the limitation of ignoring textual descriptions by using LLMs to generate and integrate them.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "SOLVES",
+            "target": "incomplete knowledge utilization",
+            "target_type": "LIMITATION",
+            "description": "LSA addresses the limitation of ignoring textual descriptions by using LLMs to generate and integrate them.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "llm",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "LSA utilizes LLMs to generate textual descriptions for KGs.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "llm",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "LSA utilizes LLMs to generate textual descriptions for KGs.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "llm",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "USED_BY",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "LSA utilizes LLMs to generate textual descriptions for KGs.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "knowledge graph reasoning kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA enhances the reasoning performance and accuracy of KGR by incorporating open-world textual information.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "IMPROVES",
+            "target": "knowledge graph reasoning kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA enhances the reasoning performance and accuracy of KGR by incorporating open-world textual information.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is a method developed to improve performance in knowledge graph reasoning.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "SOLVES",
+            "target": "kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is a method developed to improve performance in knowledge graph reasoning.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "reasoning performance",
+            "target_type": "METRIC",
+            "description": "Experimental results demonstrate that LSA achieves good reasoning performance.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "EVALUATED_ON",
+            "target": "reasoning performance",
+            "target_type": "METRIC",
+            "description": "Experimental results demonstrate that LSA achieves good reasoning performance.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "reasoning performance",
+            "target_type": "METRIC",
+            "description": "Experimental results demonstrate that LSA achieves good reasoning performance.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "rgcn",
+            "source_type": "ALGORITHM",
+            "relation": "INSTANCE_OF",
+            "target": "gnn-based models",
+            "target_type": "METHOD",
+            "description": "RGCN is an example of GNN-based models.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "ALGORITHM",
+            "relation": "INSTANCE_OF",
+            "target": "gnn-based models",
+            "target_type": "METHOD",
+            "description": "COMPGCN is an example of GNN-based models.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "MODEL_ARCHITECTURE",
+            "relation": "INSTANCE_OF",
+            "target": "gnn-based models",
+            "target_type": "METHOD",
+            "description": "COMPGCN is an example of GNN-based models.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "METHOD",
+            "relation": "INSTANCE_OF",
+            "target": "gnn-based models",
+            "target_type": "METHOD",
+            "description": "COMPGCN is an example of GNN-based models.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "lack of textual representation and llm integration",
+            "source_type": "LIMITATION",
+            "relation": "RESTRICTS",
+            "target": "kg representation learning models",
+            "target_type": "METHOD",
+            "description": "This limitation restricts the capabilities of existing KG models.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "nell-995",
+            "target_type": "DATASET",
+            "description": "The LSA method demonstrates generalization and reasoning on the NELL-995 dataset.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "EVALUATED_ON",
+            "target": "nell-995",
+            "target_type": "DATASET",
+            "description": "The LSA method demonstrates generalization and reasoning on the NELL-995 dataset.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "nell-995",
+            "target_type": "DATASET",
+            "description": "The LSA method demonstrates generalization and reasoning on the NELL-995 dataset.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "asymmetric strategy",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The asymmetric strategy is a key component introduced by LSA to improve representation alignment.",
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "asymmetric strategy",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The asymmetric strategy is a key component introduced by LSA to improve representation alignment.",
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "asymmetric strategy",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The asymmetric strategy is a key component introduced by LSA to improve representation alignment.",
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "graph cl",
+            "source_type": "ALGORITHM",
+            "relation": "EXTENDS",
+            "target": "contrastive learning cl",
+            "target_type": "ALGORITHM",
+            "description": "Graph CL applies the principles of Contrastive Learning to graph-structured data.",
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is designed to enhance reasoning capabilities in KGs.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "IMPROVES",
+            "target": "kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is designed to enhance reasoning capabilities in KGs.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "llms",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PROVIDES_INPUT_TO",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "LLMs generate textual information used by the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "llms",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PROVIDES_INPUT_TO",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "LLMs generate textual information used by the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "llms",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PROVIDES_INPUT_TO",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "LLMs generate textual information used by the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "INTEGRATES_INTO",
+            "target": "kge model",
+            "target_type": "MODEL_COMPONENT",
+            "description": "The LSA method incorporates enriched representations into the KGE model during the feature encoding stage.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "INTEGRATES_INTO",
+            "target": "kge model",
+            "target_type": "MODEL_COMPONENT",
+            "description": "The LSA method incorporates enriched representations into the KGE model during the feature encoding stage.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "INTEGRATES_INTO",
+            "target": "kge model",
+            "target_type": "MODEL_COMPONENT",
+            "description": "The LSA method incorporates enriched representations into the KGE model during the feature encoding stage.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "subgraph extraction",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "Subgraph extraction is one of the three key stages of the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "subgraph extraction",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "Subgraph extraction is one of the three key stages of the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "subgraph extraction",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "Subgraph extraction is one of the three key stages of the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "feature encoding",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "Feature encoding is the final stage of the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "feature encoding",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "Feature encoding is the final stage of the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "feature encoding",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "Feature encoding is the final stage of the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "subgraph extraction",
+            "target_type": "METHOD",
+            "description": "LSA utilizes subgraph extraction to isolate relevant KG information.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "subgraph extraction",
+            "target_type": "METHOD",
+            "description": "LSA utilizes subgraph extraction to isolate relevant KG information.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "subgraph extraction",
+            "target_type": "METHOD",
+            "description": "LSA utilizes subgraph extraction to isolate relevant KG information.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "INCLUDES",
+            "target": "alignment loss",
+            "target_type": "ALGORITHM",
+            "description": "LSA employs an alignment loss function to optimize representation coherence.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "subgraph extraction",
+            "source_type": "METHOD",
+            "relation": "INSPIRED",
+            "target": "grail",
+            "target_type": "METHOD",
+            "description": "The subgraph extraction mechanism in LSA is inspired by the methodology in GraIL.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "INTEGRATES",
+            "target": "kge baseline",
+            "target_type": "MODEL_COMPONENT",
+            "description": "LSA integrates LLM-generated features into the KGE baseline model.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "INTEGRATES",
+            "target": "kge baseline",
+            "target_type": "MODEL_COMPONENT",
+            "description": "LSA integrates LLM-generated features into the KGE baseline model.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "INTEGRATES",
+            "target": "kge baseline",
+            "target_type": "MODEL_COMPONENT",
+            "description": "LSA integrates LLM-generated features into the KGE baseline model.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "llm api",
+            "target_type": "ALGORITHM",
+            "description": "LSA leverages LLM APIs to perform information generation tasks.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "llm api",
+            "target_type": "ALGORITHM",
+            "description": "LSA leverages LLM APIs to perform information generation tasks.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "llm api",
+            "target_type": "ALGORITHM",
+            "description": "LSA leverages LLM APIs to perform information generation tasks.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "subgraph extraction",
+            "source_type": "METHOD",
+            "relation": "PRE_PROCESSES_FOR",
+            "target": "llm api",
+            "target_type": "ALGORITHM",
+            "description": "Subgraph extraction constrains the scope of information to prevent hallucinations in the LLM API.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "semantic augmentation",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "Semantic augmentation is one of the two parts of information generation facilitated by the LLM API in LSA.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "semantic augmentation",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "Semantic augmentation is one of the two parts of information generation facilitated by the LLM API in LSA.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "semantic augmentation",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "Semantic augmentation is one of the two parts of information generation facilitated by the LLM API in LSA.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "text description for key subgraphs",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "Text description for key subgraphs is one of the two parts of information generation facilitated by the LLM API in LSA.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "text description for key subgraphs",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "Text description for key subgraphs is one of the two parts of information generation facilitated by the LLM API in LSA.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "text description for key subgraphs",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "Text description for key subgraphs is one of the two parts of information generation facilitated by the LLM API in LSA.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "llm",
+            "target_type": "MODEL_COMPONENT",
+            "description": "LSA uses LLMs in a zero-shot manner for feature initialization and subgraph description generation.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "llm",
+            "target_type": "MODEL_COMPONENT",
+            "description": "LSA uses LLMs in a zero-shot manner for feature initialization and subgraph description generation.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "llm",
+            "target_type": "MODEL_COMPONENT",
+            "description": "LSA uses LLMs in a zero-shot manner for feature initialization and subgraph description generation.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "INTEGRATES",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA treats COMPGCN as a KGE baseline to further update features based on KG structure.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "INTEGRATES",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA treats COMPGCN as a KGE baseline to further update features based on KG structure.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "INTEGRATES",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA treats COMPGCN as a KGE baseline to further update features based on KG structure.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "INTEGRATES",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA treats COMPGCN as a KGE baseline to further update features based on KG structure.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "INTEGRATES",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA treats COMPGCN as a KGE baseline to further update features based on KG structure.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "INTEGRATES",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA treats COMPGCN as a KGE baseline to further update features based on KG structure.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "confidence assessment method",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "MITIGATES",
+            "target": "hallucination",
+            "target_type": "LIMITATION",
+            "description": "The confidence assessment method is designed to address the hallucination problem in LLM outputs.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA is designed based on the CompGCN architecture.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "transe",
+            "target_type": "ALGORITHM",
+            "description": "LSA adopts TransE as the decoder for computing basic loss.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "transe",
+            "target_type": "METHOD",
+            "description": "LSA adopts TransE as the decoder for computing basic loss.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "transe",
+            "target_type": "ALGORITHM",
+            "description": "LSA adopts TransE as the decoder for computing basic loss.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "USES",
+            "target": "transe",
+            "target_type": "METHOD",
+            "description": "LSA adopts TransE as the decoder for computing basic loss.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "transe",
+            "target_type": "ALGORITHM",
+            "description": "LSA adopts TransE as the decoder for computing basic loss.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "transe",
+            "target_type": "METHOD",
+            "description": "LSA adopts TransE as the decoder for computing basic loss.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "alignment loss",
+            "source_type": "ALGORITHM",
+            "relation": "COMPONENT_OF",
+            "target": "loverall",
+            "target_type": "METRIC",
+            "description": "Alignment loss is a part of the total optimization objective.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "alignment loss",
+            "source_type": "METRIC",
+            "relation": "COMPONENT_OF",
+            "target": "loverall",
+            "target_type": "METRIC",
+            "description": "Alignment loss is a part of the total optimization objective.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "knowledge graph completion",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA aims to predict triplet scores for knowledge graph completion.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "ADDRESSES",
+            "target": "knowledge graph completion",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA aims to predict triplet scores for knowledge graph completion.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "LSA model performance is evaluated using the FB15k-237 dataset.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "LSA model performance is evaluated using the FB15k-237 dataset.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "LSA model performance is evaluated using the FB15k-237 dataset.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "wn18rr",
+            "target_type": "DATASET",
+            "description": "LSA model performance is evaluated using the WN18RR dataset.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "EVALUATED_ON",
+            "target": "wn18rr",
+            "target_type": "DATASET",
+            "description": "LSA model performance is evaluated using the WN18RR dataset.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "wn18rr",
+            "target_type": "DATASET",
+            "description": "LSA model performance is evaluated using the WN18RR dataset.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The LLM Enhancement module is a core component of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The LLM Enhancement module is a core component of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The LLM Enhancement module is a core component of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "sa",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The Subgraph Alignment (SA) module is a core component of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "sa",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The Subgraph Alignment (SA) module is a core component of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "sa",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The Subgraph Alignment (SA) module is a core component of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "transe",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "transe",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "distmult",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "rescal",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "complex",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "conve",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "rgcn",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "kbgat",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "MODEL_ARCHITECTURE",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "fb15k-237",
+            "target_type": "DATASET",
+            "description": "Model evaluated on the dataset.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "rgcn",
+            "source_type": "ALGORITHM",
+            "relation": "APPLIES_TO",
+            "target": "link prediction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Model is used for the link prediction task.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "kbgat",
+            "source_type": "ALGORITHM",
+            "relation": "APPLIES_TO",
+            "target": "link prediction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Model is used for the link prediction task.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "ALGORITHM",
+            "relation": "APPLIES_TO",
+            "target": "relation prediction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "COMPGCN is used to address the task of relation prediction in KGs.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "MODEL_ARCHITECTURE",
+            "relation": "APPLIES_TO",
+            "target": "relation prediction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "COMPGCN is used to address the task of relation prediction in KGs.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "relation prediction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "COMPGCN is used to address the task of relation prediction in KGs.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "node and relation attention mechanisms",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "USED_BY",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "COMPGCN employs node and relation attention mechanisms to optimize embeddings.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "node and relation attention mechanisms",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "USED_BY",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "COMPGCN employs node and relation attention mechanisms to optimize embeddings.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "node and relation attention mechanisms",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "USED_BY",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "COMPGCN employs node and relation attention mechanisms to optimize embeddings.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "MEASURED_BY",
+            "target": "mrr",
+            "target_type": "METRIC",
+            "description": "LSA performance is measured using mean reciprocal rank.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "MEASURED_BY",
+            "target": "mrr",
+            "target_type": "METRIC",
+            "description": "LSA performance is measured using mean reciprocal rank.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "MEASURED_BY",
+            "target": "hitsn",
+            "target_type": "METRIC",
+            "description": "LSA performance is measured using Hits@N.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "MEASURED_BY",
+            "target": "hitsn",
+            "target_type": "METRIC",
+            "description": "LSA performance is measured using Hits@N.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "COMPARED_TO",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "ALGORITHM",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "MODEL_ARCHITECTURE",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "OUTPERFORMS",
+            "target": "compgcn",
+            "target_type": "METHOD",
+            "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "CONTRIBUTES_TO",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The module enhances the inference performance of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "CONTRIBUTES_TO",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The module enhances the inference performance of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "CONTRIBUTES_TO",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The module enhances the inference performance of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "sa module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "CONTRIBUTES_TO",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The module contributes positively to the inference performance of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "sa module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "CONTRIBUTES_TO",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The module contributes positively to the inference performance of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "sa module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "CONTRIBUTES_TO",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The module contributes positively to the inference performance of the LSA model.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The LLM enhancement module is a core component of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The LLM enhancement module is a core component of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "llm enhancement module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The LLM enhancement module is a core component of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "sa module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The SA module is a core component of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "sa module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The SA module is a core component of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "sa module",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "PART_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The SA module is a core component of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "gs-kgc",
+            "target_type": "METHOD",
+            "description": "LSA integration improves the MRR performance of GS-KGC.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "IMPROVES",
+            "target": "gs-kgc",
+            "target_type": "METHOD",
+            "description": "LSA integration improves the MRR performance of GS-KGC.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "satkgc",
+            "target_type": "METHOD",
+            "description": "LSA integration improves the MRR performance of SATKGC.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "IMPROVES",
+            "target": "satkgc",
+            "target_type": "METHOD",
+            "description": "LSA integration improves the MRR performance of SATKGC.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "chatgpt",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "ChatGPT is used as a foundational LLM within the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "chatgpt",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "ChatGPT is used as a foundational LLM within the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "chatgpt",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "ChatGPT is used as a foundational LLM within the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "deepseek",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "DeepSeek is used as a foundational LLM within the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "deepseek",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "DeepSeek is used as a foundational LLM within the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "deepseek",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "DeepSeek is used as a foundational LLM within the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "ALGORITHM",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "ALGORITHM",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "ALGORITHM",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "MODEL_ARCHITECTURE",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "MODEL_ARCHITECTURE",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "MODEL_ARCHITECTURE",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "METHOD",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "METHOD",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "compgcn",
+            "source_type": "METHOD",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "CompGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "rgcn",
+            "source_type": "ALGORITHM",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "RGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "rgcn",
+            "source_type": "ALGORITHM",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "RGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "rgcn",
+            "source_type": "ALGORITHM",
+            "relation": "BACKBONE_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "RGCN serves as a GNN backbone for the LSA method.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is designed to improve performance in Knowledge Graph Reasoning tasks.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "MODEL",
+            "relation": "APPLIES_TO",
+            "target": "kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is designed to improve performance in Knowledge Graph Reasoning tasks.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "lsa",
+            "source_type": "ALGORITHM",
+            "relation": "APPLIES_TO",
+            "target": "kgr",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "LSA is designed to improve performance in Knowledge Graph Reasoning tasks.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "confidence assessment method",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "METHOD",
+            "description": "The confidence assessment method is a functional part of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "confidence assessment method",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "MODEL",
+            "description": "The confidence assessment method is a functional part of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "confidence assessment method",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "COMPONENT_OF",
+            "target": "lsa",
+            "target_type": "ALGORITHM",
+            "description": "The confidence assessment method is a functional part of the LSA framework.",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "k",
+            "source_type": "HYPERPARAMETER",
+            "relation": "AFFECTS",
+            "target": "recall",
+            "target_type": "METRIC",
+            "description": "Increasing k improves recall initially but leads to drops when k > 5 due to semantic noise.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "k",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "AFFECTS",
+            "target": "recall",
+            "target_type": "METRIC",
+            "description": "Increasing k improves recall initially but leads to drops when k > 5 due to semantic noise.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "alpha",
+            "source_type": "HYPERPARAMETER",
+            "relation": "AFFECTS",
+            "target": "link prediction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Increasing alpha disrupts the balance between the contrastive loss and link prediction task loss, leading to suboptimal learning.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "alpha",
+            "source_type": "MODEL_COMPONENT",
+            "relation": "AFFECTS",
+            "target": "link prediction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Increasing alpha disrupts the balance between the contrastive loss and link prediction task loss, leading to suboptimal learning.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ke liang",
+            "source_type": "RESEARCHER",
+            "relation": "INTERESTED_IN",
+            "target": "multiview clustering",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Ke Liang lists multiview clustering as a research interest.",
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "source": "ke liang",
+            "source_type": "RESEARCHER",
+            "relation": "INTERESTED_IN",
+            "target": "multiview clustering",
+            "target_type": "RESEARCH_TOPIC",
+            "description": "Ke Liang lists multiview clustering as a research interest.",
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "source": "xinwang liu",
+            "source_type": "RESEARCHER",
+            "relation": "INTERESTED_IN",
+            "target": "kernel learning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Xinwang Liu lists kernel learning as a research interest.",
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        },
+        {
+            "source": "xinwang liu",
+            "source_type": "RESEARCHER",
+            "relation": "INTERESTED_IN",
+            "target": "kernel learning",
+            "target_type": "RESEARCH_TOPIC",
+            "description": "Xinwang Liu lists kernel learning as a research interest.",
+            "sources": [
+                {
+                    "chunk_id": 30,
+                    "page_number": 13
+                }
+            ]
+        }
+    ],
+    "validation_summary": {
+        "total_entities": 199,
+        "unique_entities": 131,
+        "total_relationships": 84,
+        "unique_relationships": 204,
+        "invalid_entities": 0,
+        "invalid_relationships": 0,
+        "unchecked_relationships": 44,
+        "ontology_evolution": {
+            "unknown_entity_types": [],
+            "unknown_relationship_types": [],
+            "normalized_entities": [],
+            "normalized_relationships": [],
+            "new_entity_types": [],
+            "new_relationship_types": [],
+            "rejected_concepts": [],
+            "status": "unchanged"
+        }
+    }
+}

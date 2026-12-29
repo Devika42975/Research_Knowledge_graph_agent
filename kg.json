@@ -1,0 +1,567 @@
+{
+  "responderUsername": "GitHub Copilot",
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_35a61e7d-387f-41ff-a12e-9690ff04c2e3",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 411
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 412
+            },
+            "text": "Hi I need one help from you so I'll share one zip file with you can you keep fit with you so I'll log in with this account again into another system or another desktop or laptop so I want this zip file there so how can I proceed is it like can I share it with you will you be able to again give it back to me or will you be able to give me to download Is there any other option or how it works just let me know ",
+            "kind": "text"
+          }
+        ],
+        "text": "Hi I need one help from you so I'll share one zip file with you can you keep fit with you so I'll log in with this account again into another system or another desktop or laptop so I want this zip file there so how can I proceed is it like can I share it with you will you be able to again give it back to me or will you be able to give me to download Is there any other option or how it works just let me know "
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "vscode.implicit.file",
+            "name": "file:agents.py",
+            "value": {
+              "$mid": 1,
+              "fsPath": "c:\\Users\\SP001069918\\Downloads\\kg\\Backend_ontology\\app\\src\\enterprise_langgraph\\agents.py",
+              "_sep": 1,
+              "external": "file:///c%3A/Users/SP001069918/Downloads/kg/Backend_ontology/app/src/enterprise_langgraph/agents.py",
+              "path": "/C:/Users/SP001069918/Downloads/kg/Backend_ontology/app/src/enterprise_langgraph/agents.py",
+              "scheme": "file"
+            },
+            "modelDescription": "User's active file"
+          }
+        ]
+      },
+      "response": [
+        {
+          "kind": "autoModeResolution",
+          "resolved": {
+            "id": "gpt-6-luna",
+            "name": "gpt-6-luna",
+            "reason": "Copilot Fusion selected GPT-6 Luna because it was the best choice out of the models available in your plan."
+          },
+          "fusion": true
+        },
+        {
+          "kind": "thinking",
+          "id": "2cf68702-e8a9-40f0-b578-285c8ab8fc51",
+          "value": "**Explaining file sharing limits**\n\nI have to clarify that I can't retain files across sessions or accounts, which means I can't guarantee that I can provide a download later. If the user needs to share files, I might suggest options like cloud storage (OneDrive, Google Drive, Dropbox), GitHub private repos for source code, or even USB/email. It's important to prioritize privacy! If uploads are enabled in the chat, they can be used now, but I can't hold onto them for later retrieval across devices.",
+          "reasoningTimingSource": "provider",
+          "reasoningStartedAt": 1798302471257,
+          "reasoningDurationMs": 1225,
+          "generatedTitle": "Explaining file sharing limits"
+        },
+        {
+          "value": "You can upload the ZIP here if the chat supports attachments, and I can help with its contents during this conversation. But please don’t rely on me to store it or provide it again later on another device—chat history and file availability can vary, and I can’t guarantee the ZIP will be downloadable in a future session.\n\nFor reliable access across devices, upload it to your own storage, such as OneDrive, Google Drive, or Dropbox, then sign in on the other device and download it. For code projects, a private GitHub repository is another option. Avoid uploading anything sensitive unless you’re comfortable storing it with that service.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false
+        }
+      ],
+      "agent": {
+        "id": "agent-host-copilotcli",
+        "name": "agent-host-copilotcli",
+        "fullName": "Copilot",
+        "description": "Copilot SDK agent running in the local agent host process",
+        "extensionId": {
+          "value": "vscode.agent-host",
+          "_lower": "vscode.agent-host"
+        },
+        "extensionPublisherId": "vscode",
+        "extensionDisplayName": "Agent Host",
+        "isDefault": false,
+        "isDynamic": true,
+        "isCore": true,
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          }
+        },
+        "slashCommands": [],
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask"
+        ],
+        "disambiguation": []
+      },
+      "timestamp": 1798302463269,
+      "modelId": "agent-host-copilotcli:auto",
+      "modelConfiguration": {
+        "tier": "balance",
+        "vscode.modelConfiguration.tier.source": "default"
+      },
+      "modeInfo": {
+        "kind": "ask",
+        "isBuiltin": false,
+        "modeInstructions": {
+          "uri": {
+            "$mid": 1,
+            "external": "vscode-agent-host://local/agents/ask.agent.md?_ah%3DeyJzY2hlbWUiOiJjb3BpbG90LWJ1aWx0aW4ifQ",
+            "path": "/agents/ask.agent.md",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJjb3BpbG90LWJ1aWx0aW4ifQ"
+          },
+          "name": "Ask",
+          "content": "",
+          "toolReferences": [],
+          "isBuiltin": false
+        },
+        "telemetryModeId": "custom",
+        "telemetryModeName": "Ask",
+        "permissionLevel": "default"
+      },
+      "responseId": "response_f4f18bf7-e45e-464c-a2b6-a0bef0762c74",
+      "result": {
+        "timings": {
+          "firstProgress": 7430,
+          "totalElapsed": 9361
+        },
+        "details": "Copilot Fusion (gpt-6-luna) • 0.1 credits",
+        "metadata": {
+          "resolvedModel": "gpt-6-luna"
+        }
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1798302473198
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "responseTimestamp": 1798302463269,
+      "timeSpentWaiting": 0,
+      "promptTokens": 8667,
+      "completionTokens": 310,
+      "lastCallCompletionTokens": 310,
+      "promptTokenDetails": [
+        {
+          "category": "System",
+          "label": "System prompt",
+          "percentageOfPrompt": 60
+        },
+        {
+          "category": "System",
+          "label": "Tool Definitions",
+          "percentageOfPrompt": 31
+        },
+        {
+          "category": "User Context",
+          "label": "Messages",
+          "percentageOfPrompt": 9
+        }
+      ],
+      "latestModelCall": {
+        "duration": 4602,
+        "outputTokens": 310
+      },
+      "copilotCredits": 0.12383,
+      "modelTotals": [
+        {
+          "model": "gpt-6-luna",
+          "inputTokens": 8667,
+          "cachedTokens": 0,
+          "outputTokens": 310
+        }
+      ],
+      "sessionCopilotCredits": 0.12383,
+      "sessionCopilotCreditsStatus": "complete",
+      "elapsedMs": 9929
+    },
+    {
+      "requestId": "request_ac2578e0-1628-4e46-8ef0-8329288ce959",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 32
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 33
+            },
+            "text": "#attachment:Backend_ontology.zip",
+            "id": "file:///c%3A/Users/SP001069918/Downloads/Backend_ontology.zip",
+            "fullName": "Backend_ontology.zip",
+            "isFile": true,
+            "isDirectory": false,
+            "isAttachmentReference": true,
+            "promptTextOverride": "[Backend_ontology.zip](file:///c%3A/Users/SP001069918/Downloads/Backend_ontology.zip)",
+            "kind": "dynamic"
+          },
+          {
+            "range": {
+              "start": 32,
+              "endExclusive": 56
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 33,
+              "endLineNumber": 1,
+              "endColumn": 57
+            },
+            "text": " keep it with you safely",
+            "kind": "text"
+          }
+        ],
+        "text": "#attachment:Backend_ontology.zip keep it with you safely"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "value": {
+              "$mid": 1,
+              "fsPath": "c:\\Users\\SP001069918\\Downloads\\Backend_ontology.zip",
+              "_sep": 1,
+              "external": "file:///c%3A/Users/SP001069918/Downloads/Backend_ontology.zip",
+              "path": "/C:/Users/SP001069918/Downloads/Backend_ontology.zip",
+              "scheme": "file"
+            },
+            "id": "file:///c%3A/Users/SP001069918/Downloads/Backend_ontology.zip",
+            "name": "Backend_ontology.zip",
+            "omittedState": 0
+          },
+          {
+            "kind": "file",
+            "id": "vscode.implicit.file",
+            "name": "file:agents.py",
+            "value": {
+              "$mid": 1,
+              "fsPath": "c:\\Users\\SP001069918\\Downloads\\kg\\Backend_ontology\\app\\src\\enterprise_langgraph\\agents.py",
+              "_sep": 1,
+              "external": "file:///c%3A/Users/SP001069918/Downloads/kg/Backend_ontology/app/src/enterprise_langgraph/agents.py",
+              "path": "/C:/Users/SP001069918/Downloads/kg/Backend_ontology/app/src/enterprise_langgraph/agents.py",
+              "scheme": "file"
+            },
+            "modelDescription": "User's active file"
+          }
+        ]
+      },
+      "response": [
+        {
+          "value": "I can see the ZIP is referenced, but I can’t keep it as dependable storage or make it available in a future chat on another device. The link shown is to a file on your current computer, so it won’t work on your other device by itself.\n\nFor safe access across devices, upload the 585.7 MB ZIP to your OneDrive, Google Drive, or Dropbox account, wait for the upload to finish, then sign in to that account on the other device to download it. Keep a second copy on an external drive if the file is important.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false
+        }
+      ],
+      "agent": {
+        "id": "agent-host-copilotcli",
+        "name": "agent-host-copilotcli",
+        "fullName": "Copilot",
+        "description": "Copilot SDK agent running in the local agent host process",
+        "extensionId": {
+          "value": "vscode.agent-host",
+          "_lower": "vscode.agent-host"
+        },
+        "extensionPublisherId": "vscode",
+        "extensionDisplayName": "Agent Host",
+        "isDefault": false,
+        "isDynamic": true,
+        "isCore": true,
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          }
+        },
+        "slashCommands": [],
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask"
+        ],
+        "disambiguation": []
+      },
+      "timestamp": 1798302532462,
+      "modeInfo": {
+        "kind": "ask",
+        "isBuiltin": false,
+        "modeInstructions": {
+          "uri": {
+            "$mid": 1,
+            "external": "vscode-agent-host://local/agents/ask.agent.md?_ah%3DeyJzY2hlbWUiOiJjb3BpbG90LWJ1aWx0aW4ifQ",
+            "path": "/agents/ask.agent.md",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJjb3BpbG90LWJ1aWx0aW4ifQ"
+          },
+          "name": "Ask",
+          "content": "",
+          "toolReferences": [],
+          "isBuiltin": false
+        },
+        "telemetryModeId": "custom",
+        "telemetryModeName": "Ask",
+        "permissionLevel": "default"
+      },
+      "responseId": "response_15bd8a46-0062-4463-95b2-2761805c58d1",
+      "result": {
+        "timings": {
+          "firstProgress": 6232,
+          "totalElapsed": 6703
+        }
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1798302539352
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "responseTimestamp": 1798302532462,
+      "timeSpentWaiting": 0,
+      "promptTokens": 9231,
+      "completionTokens": 312,
+      "lastCallCompletionTokens": 312,
+      "latestModelCall": {
+        "duration": 3670,
+        "outputTokens": 312
+      },
+      "copilotCredits": 0.031344,
+      "modelTotals": [
+        {
+          "model": "gpt-6-luna",
+          "inputTokens": 9231,
+          "cachedTokens": 8664,
+          "outputTokens": 312
+        }
+      ],
+      "sessionCopilotCredits": 0.12383,
+      "sessionCopilotCreditsStatus": "complete",
+      "elapsedMs": 6890
+    },
+    {
+      "requestId": "request_d02a3788-ea3c-4782-91e3-5bd81b2b215f",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 33
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 34
+            },
+            "text": "how can i share this chat history",
+            "kind": "text"
+          }
+        ],
+        "text": "how can i share this chat history"
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "thinking",
+          "id": "23085ac1-a17a-4606-919a-89e2e726bcd0",
+          "value": "**Exploring Copilot chat options**\n\nI need to consider how to answer questions about sharing chat history in VSCode Copilot. It seems like sharing may depend on the user interface. I should explain options like exporting or copying chat messages, taking screenshots, or using a \"Share\" button in the chat view. It’s interesting that the VSCode GitHub Copilot chat appears to have its own conversation-sharing feature. I guess I'll look for some current documentation and possibly perform a web search for specific details.",
+          "reasoningTimingSource": "provider",
+          "reasoningStartedAt": 1798302724899,
+          "reasoningDurationMs": 1216,
+          "generatedTitle": "Exploring Copilot chat options"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "invocationMessage": {
+            "value": "Searching the web for `VS Code Copilot Chat share conversation chat history export share chat link 2026`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Searched the web for `VS Code Copilot Chat share conversation chat history export share chat link 2026`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "originMessage": "github-mcp-server (MCP Server)",
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "source": {
+            "type": "agent-host-mcp",
+            "label": "Agent Host MCP"
+          },
+          "icon": {
+            "id": "mcp"
+          },
+          "resultDetails": {
+            "input": "{\n  \"query\": \"VS Code Copilot Chat share conversation chat history export share chat link 2026\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "{\"search_result_groups\":[{\"search_result_type\":\"webResults\",\"items\":[{\"index\":null,\"title\":\"Save, sync, and query session history\",\"snippets\":[\"Keep a copy of an agent conversation, find earlier work, or share results with collaborators. Export or copy a conversation for a standalone record, or use session-history tracking and sync to search across your work. ... Export a chat session as a JSON file\\n\\n\\n1. Open the session in the Chat view.\\n2. Run **Chat: Export Chat...** from the Command Palette (⇧⌘P (Windows, Linux Ctrl+Shift+P)).\\n3. Choose where to save the JSON file. ... Save, search, and share session history in Visual Studio Code with exports, sync, and privacy controls.\"],\"semantic_document\":null,\"url\":\"https://code.visualstudio.com/docs/agents/run/sessions/session-history\",\"last_updated_date\":\"2021-11-03T00:00:00.0000000\",\"crawled_at\":\"2026-12-22T00:25:00.0000000Z\",\"language\":\"en\",\"raw_data\":null,\"safety_signal\":{\"is_adult\":false}},{\"index\":null,\"title\":\"https://code.visualstudio.com/docs/agents/run/sessions/session-history.md\",\"snippets\":[\"Export or copy a conversation for a standalone record, or use session-history tracking and sync to search across your work.  VS Code maintains a searchable history of your Copilot harness sessions. These actions are separate from uploading session history with sync.  * **Stopping export:** VS Code stops exporting updates for a session if you disable `setting (chat.sessionSync.enabled)`, add its repository to `setting (chat.sessionSync.excludeRepositories)`, or move the session to a different working directory.  \"],\"semantic_document\":null,\"url\":\"https://code.visualstudio.com/docs/agents/run/sessions/session-history.md\",\"last_updated_date\":null,\"crawled_at\":\"2026-12-18T10:30:00.0000000Z\",\"language\":\"en\",\"raw_data\":null,\"safety_signal\":{\"is_adult\":false}}]}],\"error_message\":null,\"no_results_message\":null,\"cached\":false}",
+                "isText": true,
+                "mimeType": "application/json"
+              }
+            ],
+            "isError": false
+          },
+          "toolCallId": "call_c1646dee58194ea19d6ce506e25f670b",
+          "toolId": "web_search",
+          "summary": {
+            "kind": "unknown"
+          },
+          "startedAt": 1798302726196,
+          "completedAt": 1798302729860
+        },
+        {
+          "kind": "thinking",
+          "id": "b2c462ab-2673-4909-b098-e896b3a46558",
+          "value": "**Exploring data export solutions**\n\nI see we have a straightforward task: exporting Chat JSON. I should consider that sharing the same account across systems might need chat synchronization settings, and that conversation history needs to be separate from the zip file. I'll need to fetch the current documentation from VS Code for the specifics on how to proceed. It’s important to double-check those details to get everything right!",
+          "reasoningTimingSource": "provider",
+          "reasoningStartedAt": 1798302731975,
+          "reasoningDurationMs": 1094,
+          "generatedTitle": "Exploring data export solutions"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "invocationMessage": {
+            "value": "Allow fetching web content?",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Fetched [https://code.visualstudio.com/docs/agents/run/sessions/session-history](https://code.visualstudio.com/docs/agents/run/sessions/session-history)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "resultDetails": {
+            "input": "{\"url\":\"https://code.visualstudio.com/docs/agents/run/sessions/session-history\"}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "Contents of https://code.visualstudio.com/docs/agents/run/sessions/session-history:\n#### Related\n\nTry it\n\nLaunch a chat prompt that summarizes your recent coding sessions into a standup report.\n\n[Open in VS Code](vscode://GitHub.Copilot-Chat/chat?agent=agent%26prompt=%2Fchronicle%3Astandup)\n\n*   Stable\n*   Insiders\n\n# Save, sync, and query session history\n\n*\n*   [View as Markdown](/docs/agents/run/sessions/session-history.md)\n*\n*   [Ask in VS Code](vscode://GitHub.Copilot-Chat/chat?prompt=Read%20https%3A%2F%2Fcode.visualstudio.com%2Fdocs%2Fagents%2Frun%2Fsessions%2Fsession-history%20and%20answer%20questions%20about%20the%20content.&windowId=_blank)\n*   [Ask in VS Code Insiders](vscode-insiders://GitHub.Copilot-Chat/chat?prompt=Read%20https%3A%2F%2Fcode.visualstudio.com%2Fdocs%2Fagents%2Frun%2Fsessions%2Fsession-history%20and%20answer%20questions%20about%20the%20content.&windowId=_blank)\n\nKeep a copy of an agent conversation, find earlier work, or share results with collaborators. Export or copy a conversation for a standalone record, or use session-history tracking and sync to search across your work.\n\nVS Code maintains a searchable history of your Copilot harness sessions. Session sync can upload read-only local session history to your GitHub account for cross-device access and sharing. With sync enabled, you can query work from VS Code, Copilot CLI, code review, and the GitHub Copilot app.\n\nSynced sessions are private unless you explicitly share them, and sync alone does not make a session continuable remotely. To resume a local task, see [Find and resume a session](/docs/agents/run/sessions/manage-sessions#_find-and-resume-a-session). To continue a session from another device, use [GitHub environments](/docs/agents/run/remote-agent-sessions#_github-environments).\n\n## Export or copy a conversation\n\nExporting and copying create standalone records. These actions are separate from uploading session history with sync.\n\n### Export a chat session as a JSON file\n\nTo save all prompts and responses from a conversation:\n\n1.  Open the session in the Chat view.\n2.  Run **Chat: Export Chat...** from the Command Palette (⇧⌘P (Windows, Linux Ctrl+Shift+P)).\n3.  Choose where to save the JSON file.\n\n### Copy chat messages as Markdown\n\nRight-click a message or the chat background in the Chat view and choose:\n\n*   **Copy**: Copy an individual prompt or response, including its text, thinking steps, and tool calls.\n*   **Copy All**: Copy the entire conversation, including prompts, responses, thinking steps, and tool calls.\n*   **Copy Final Response**: Copy only the final Markdown section after the last tool call, without intermediate steps.\n\n Important\n\nReview exported files and copied messages before sharing. They can contain sensitive prompts, responses, or tool output.\n\n## Enable or disable session sync\n\nExperimental **Session sync** is experimental and might change or be removed. \n\nCheck the [session sync status](#_session-sync-status) to see whether sync is enabled. Use chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders to set your preference:\n\n*   To sync session history, set chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders to `true`. Local session tracking must also be enabled with github.copilot.chat.localIndex.enabled Open in VS Code Open in VS Code Insiders .\n*   To turn off session-history sync, set chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders to `false`. You can keep local session tracking enabled. Turning off sync does not delete data already synced to GitHub.com; see [Delete synced sessions](#_delete-synced-sessions).\n\nReview [what gets tracked](#_what-gets-tracked) and the [privacy controls](#_privacy-and-data-control) before turning on sync. If your organization disables sync by policy, you cannot override that restriction.\n\n Note\n\nSession-history sync is separate from the prompts and context sent to a model during an agent session. Turning off sync does not stop those model requests.\n\n### What syncs for local Copilot sessions\n\nEnabling chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders uploads read-only history for eligible new local Copilot sessions on **This Computer**:\n\n*   **New sessions only:** Sync applies to fresh local Copilot sessions created after you enable the setting. Drafts or sessions already open before you change the setting are not synced retroactively.\n\n*   **Eligible workspaces:** The session must use a single local folder in a GitHub.com repository and syncs its main conversation. Workspace-less chats, multi-folder workspaces, nested chats, inline chats, and GitHub Enterprise Server repositories are not synced.\n\n*   **Read-only remote listing:** Synced sessions appear as read-only history in [GitHub Copilot on GitHub.com](https://github.com/copilot) (under **Completed** once finished) and on the **Remote** tab of `/resume` in Copilot CLI. They might take a few minutes to appear and cannot be resumed remotely through sync alone.\n\n*   **Stopping export:** VS Code stops exporting updates for a session if you disable chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders , add its repository to chat.sessionSync.excludeRepositories Open in VS Code Open in VS Code Insiders , or move the session to a different working directory.\n\n### Session sync and GitHub environments\n\nSession sync ( chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders ) uploads read-only history, whereas sharing your computer through **Remote Connections** > **GitHub Environments** enables live remote continuation. The two features work independently and share the same session identity so sessions are not duplicated:\n\n| Session sync | GitHub Environments sharing | Behavior for new local Copilot sessions                                                                |\n| ------------ | --------------------------- | ------------------------------------------------------------------------------------------------------ |\n| Off          | Off                         | The session stays local and does not appear in remote lists.                                           |\n| On           | Off                         | One read-only session appears on GitHub.com and in Copilot CLI. It cannot be continued remotely.       |\n| Off          | On                          | One session appears and can be continued remotely through the shared environment.                      |\n| On           | On                          | One session appears, without duplicates, and can be continued remotely through the shared environment. |\n\nIf a session is already listed as read-only from session sync, turning on **GitHub Environments** sharing on the same computer makes that existing session continuable remotely without creating a second entry. Keep VS Code open and the computer online for live remote continuation. For setup steps, see [Make a host available for remote access](/docs/agents/run/remote-agent-sessions#_make-a-host-available-for-remote-access).\n\n## Exclude repositories from sync\n\nUse chat.sessionSync.excludeRepositories Open in VS Code Open in VS Code Insiders to prevent sessions in specific repositories from syncing to the cloud. The setting accepts exact `owner/repo` names or glob patterns:\n\n```\n\"chat.sessionSync.excludeRepositories\": [\n    \"my-org/private-repo\",\n    \"my-org/secret-*\"\n]\n```\n\nSessions from matching repositories are not uploaded by session sync.\n\n## Enterprise policy\n\nFor Copilot Business and Copilot Enterprise users, two policies control session sync:\n\n*   **GitHub.com enterprise policy** (\"Store local sessions in the Cloud\"): enterprise and organization owners configure this on GitHub.com to enable or disable cloud sync for their users.\n*   **VS Code group policy** (`CopilotSessionSync`): when disabled, the chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders setting is forced to `false` and sessions stay local only.\n\n Important\n\nEnabling the policy does not give administrators access to your session data. Synced sessions are tied to your personal account and are accessible only to you by default.\n\nWhen disabled by policy, the session sync status shows **Disabled by policy** and users cannot override the setting.\n\n## Share a session\n\nSessions are not shared by default. On GitHub.com, you can share a synced session for view-only access to anyone who has access to the repository:\n\n1.  Open the **Agents** tab on GitHub.com.\n2.  Select a session and open **Sharing settings** from the `...` menu.\n3.  Enable sharing to give repository collaborators view-only access.\n\nRecipients can view the session's prompts, responses, and file changes, but cannot steer or modify the session. Shared sessions are not indexed for other users' session queries.\n\n## Session sync status\n\nThe session sync status appears in the Copilot status bar in the Chat view. It shows the current state of cloud sync:\n\n| State                  | Description                                                                        |\n| ---------------------- | ---------------------------------------------------------------------------------- |\n| **Not enabled**        | Session-history sync is off. This does not delete previously synced data.          |\n| **Enabled**            | Sessions are syncing to your GitHub account.                                       |\n| **N sessions synced**  | Shows how many sessions have been uploaded. Select to view sessions on GitHub.com. |\n| **Syncing N sessions** | Upload is in progress.                                                             |\n| **Disabled by policy** | Your organization's policy prevents session sync.                                  |\n| **Sync error**         | Something went wrong during the last sync. Try again later.                        |\n\n## Privacy and data control\n\n*   Sessions are private to you by default. Synced sessions are tied to your personal GitHub account and are accessible only to you unless you explicitly share them.\n*   Before syncing, VS Code filters detected secrets by matching known patterns and secret values. This can redact tokens, API keys, and credentials, but it might not detect every secret.\n*   You can turn off sync at any time by setting chat.sessionSync.enabled Open in VS Code Open in VS Code Insiders to `false`. Existing synced sessions remain on GitHub.com until you delete them.\n\n Important\n\nAvoid including secrets in prompts and tool output, and review session contents before sharing. Do not rely on secret filtering to remove every sensitive value.\n\n## Delete synced sessions\n\nTo delete synced session data, run the **Delete Session Sync Data** command (`github.copilot.sessionSync.deleteSessions`) from the Command Palette. The command shows a picker where you select which sessions to remove. After selecting sessions, you choose the deletion scope:\n\n*   **Delete from local and cloud**: removes session data from your machine and from GitHub.com. This action cannot be undone.\n*   **Delete from cloud only**: removes session data from GitHub.com but keeps local data intact.\n\nYou can also hide or delete individual synced sessions from the **Agents** tab on GitHub.com. Hiding a session removes it from your session index so it no longer appears in query results.\n\n Note\n\nThe **Delete Session Sync Data** command requires session sync to be enabled. If sync is off or disabled by policy, manage previously synced sessions from the **Agents** tab on GitHub.com instead.\n\n## Query session history with Chronicle\n\nUse Chronicle commands or natural-language questions to search past sessions, generate standup reports, and get personalized usage tips.\n\n### Chronicle commands\n\nEnter these commands in the chat input:\n\n| Command                     | Description                                                                                                                    |\n| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |\n| `/chr\n\n<note>Content truncated. Call the fetch tool with a start_index of 12000 to get more content.</note>",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "toolCallId": "call_412b2dbaba8b4e6aa79922fc52dc6ce8",
+          "toolId": "web_fetch",
+          "summary": {
+            "kind": "unknown"
+          },
+          "startedAt": 1798302733163,
+          "completedAt": 1798302738303
+        },
+        {
+          "kind": "thinking",
+          "id": "3f34252a-baaa-4645-b3f3-3827b6963953",
+          "value": "**Explaining chat sharing in VS Code**\n\nI need to clarify how to manage chat history in VS Code. Users can export the chat as JSON or copy it as Markdown. To see the chat from another machine, they’d need to enable session sync in settings, linked to their GitHub repository. The user might be referring to a chat history with AI in Copilot SDK. They can also use \"Chat: Export Chat...\" through the command palette for current conversations. I'll ensure to link to the official source for more details.",
+          "reasoningTimingSource": "provider",
+          "reasoningStartedAt": 1798302741466,
+          "reasoningDurationMs": 1300,
+          "generatedTitle": "Explaining chat sharing in VS Code"
+        },
+        {
+          "value": "If you mean this VS Code Copilot chat, you can save or share it:\n\n- **Save the whole conversation:** Open it in the Chat view, press **Ctrl+Shift+P**, run **Chat: Export Chat...**, and choose where to save the JSON file. You can then transfer that file using OneDrive, Google Drive, or another storage service.\n- **Copy it as text:** Right-click the chat background and choose **Copy All**, then paste it into a document.\n- **Access sessions on another computer:** VS Code has an experimental **Session sync** setting (`chat.sessionSync.enabled`). It syncs eligible new sessions to your GitHub account; it won’t necessarily sync this existing chat. Review the privacy details before enabling it.\n- **Share a synced session:** On GitHub.com, you can enable view-only sharing for repository collaborators.\n\nReview the conversation before sharing, since it may contain private information. See [VS Code’s session-history guide](https://code.visualstudio.com/docs/agents/run/sessions/session-history) for details.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false
+        }
+      ],
+      "agent": {
+        "id": "agent-host-copilotcli",
+        "name": "agent-host-copilotcli",
+        "fullName": "Copilot",
+        "description": "Copilot SDK agent running in the local agent host process",
+        "extensionId": {
+          "value": "vscode.agent-host",
+          "_lower": "vscode.agent-host"
+        },
+        "extensionPublisherId": "vscode",
+        "extensionDisplayName": "Agent Host",
+        "isDefault": false,
+        "isDynamic": true,
+        "isCore": true,
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          }
+        },
+        "slashCommands": [],
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask"
+        ],
+        "disambiguation": []
+      },
+      "timestamp": 1798302705244,
+      "responseId": "response_c206632f-260a-4473-9da7-163405927668",
+      "responseMarkdownInfo": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1798302743805
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "responseTimestamp": 1798302705244,
+      "timeSpentWaiting": 0,
+      "promptTokens": 12516,
+      "completionTokens": 625,
+      "lastCallCompletionTokens": 378,
+      "latestModelCall": {
+        "duration": 5131,
+        "outputTokens": 378
+      },
+      "copilotCredits": 0.171693,
+      "modelTotals": [
+        {
+          "model": "gpt-6-luna",
+          "inputTokens": 31825,
+          "cachedTokens": 22378,
+          "outputTokens": 625
+        }
+      ],
+      "sessionCopilotCredits": 0.266214,
+      "sessionCopilotCreditsStatus": "complete",
+      "elapsedMs": 38561
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+google-genai
+python-dotenv
+fastapi
+uvicorn
+pymupdf
+spacy
+neo4j
+sqlalchemy
+pydantic
+python-multipart
+httpx

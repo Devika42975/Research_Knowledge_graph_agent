@@ -1,0 +1,2056 @@
+{
+    "filename": "Ontology_paper.pdf",
+    "total_chunks": 17,
+    "processed_chunks": 17,
+    "entities": [
+        {
+            "name": "rag performance improvement",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Improving Retrieval-Augmented Generation performance by optimizing knowledge representation.",
+            "aliases": [
+                "RAG performance improvement"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "ontology-guided knowledge graph construction",
+            "type": "METHOD",
+            "description": "A method of building Knowledge Graphs using ontologies derived from relational databases or textual corpora.",
+            "aliases": [
+                "Ontology-guided Knowledge Graph construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "vector-based rag",
+            "type": "ALGORITHM",
+            "description": "A baseline RAG approach using vector databases for semantic similarity search.",
+            "aliases": [
+                "Vector-based RAG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "graphrag",
+            "type": "ALGORITHM",
+            "description": "A graph-based RAG approach that leverages Knowledge Graphs to encode explicit relationships.",
+            "aliases": [
+                "GraphRAG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "granterai grant application dataset",
+            "type": "DATASET",
+            "description": "A real-world dataset used to evaluate RAG system performance.",
+            "aliases": [
+                "Granter.ai grant application dataset"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "rag performance",
+            "type": "METRIC",
+            "description": "The effectiveness of the RAG system in retrieving and generating accurate information.",
+            "aliases": [
+                "RAG performance"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "outperforming vector retrieval",
+            "type": "RESULT",
+            "description": "Ontology-guided KGs substantially outperformed vector retrieval baselines.",
+            "aliases": [
+                "Outperforming vector retrieval"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "complexity of ontology merging",
+            "type": "LIMITATION",
+            "description": "An inherent challenge in text-based ontology construction approaches.",
+            "aliases": [
+                "Complexity of ontology merging"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "automated ontology learning",
+            "type": "FUTURE_WORK",
+            "description": "Further exploring the potential of automated ontology learning from various data sources for KG construction.",
+            "aliases": [
+                "Automated ontology learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "rag performance with kg construction strategies",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The impact of different knowledge graph construction strategies on the performance of Retrieval-Augmented Generation.",
+            "aliases": [
+                "RAG performance with KG construction strategies"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "vector rag",
+            "type": "METHOD",
+            "description": "Standard retrieval-augmented generation using vector embeddings.",
+            "aliases": [
+                "Vector RAG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "retrieval over kgs",
+            "type": "METHOD",
+            "description": "Retrieval process utilizing knowledge graphs constructed from ontologies.",
+            "aliases": [
+                "Retrieval over KGs"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "retrieval accuracy",
+            "type": "METRIC",
+            "description": "A measure of the correctness of retrieved information.",
+            "aliases": [
+                "Retrieval accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "reasoning quality",
+            "type": "METRIC",
+            "description": "A measure of the quality of reasoning derived from retrieved data.",
+            "aliases": [
+                "Reasoning quality"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "graph-based rag",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Improving retrieval accuracy, generation quality, and reasoning in Retrieval-Augmented Generation systems using structured graph representations.",
+            "aliases": [
+                "Graph-based RAG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "integrating textual chunks into graph structures",
+            "type": "METHOD",
+            "description": "The process of incorporating textual content directly into the Knowledge Graph to enrich context and enable deeper reasoning.",
+            "aliases": [
+                "Integrating textual chunks into graph structures"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "ontology extraction from relational databases",
+            "type": "METHOD",
+            "description": "A cost-efficient approach to building ontologies using stable database schemas instead of repeated LLM inference on text corpora.",
+            "aliases": [
+                "Ontology extraction from relational databases"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "hybridrag",
+            "type": "ALGORITHM",
+            "description": "A RAG architecture that integrates both Knowledge Graphs and vector databases for improved retrieval accuracy and answer quality.",
+            "aliases": [
+                "HybridRAG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "generation quality",
+            "type": "METRIC",
+            "description": "A measure of the relevance and correctness of the output generated by the LLM.",
+            "aliases": [
+                "Generation quality"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "computational cost",
+            "type": "LIMITATION",
+            "description": "The high resource requirements associated with repeated LLM inference in text-based ontology learning.",
+            "aliases": [
+                "Computational cost"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The process of creating structured representations of knowledge from various data sources.",
+            "aliases": [
+                "Knowledge Graph Construction",
+                "Knowledge graph construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "construction complexity",
+            "type": "LIMITATION",
+            "description": "Difficulty in integrating diverse data sources to produce high-quality knowledge graphs.",
+            "aliases": [
+                "Construction complexity"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "maintenance",
+            "type": "LIMITATION",
+            "description": "The challenge of keeping knowledge graphs updated and adapted to new data.",
+            "aliases": [
+                "Maintenance"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "rule-based methods",
+            "type": "METHOD",
+            "description": "A KG construction technique using predefined rules.",
+            "aliases": [
+                "Rule-based methods"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "statistical methods",
+            "type": "METHOD",
+            "description": "A KG construction technique using probabilistic models.",
+            "aliases": [
+                "Statistical methods"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "llm-driven methods",
+            "type": "METHOD",
+            "description": "A KG construction technique leveraging large language models.",
+            "aliases": [
+                "LLM-driven methods"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "accuracy coverage and consistency",
+            "type": "METRIC",
+            "description": "Evaluation measures used to assess the quality of constructed knowledge graphs.",
+            "aliases": [
+                "Accuracy, coverage, and consistency"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "ontology learning",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of automating the creation of ontologies from structured and unstructured data using LLMs.",
+            "aliases": [
+                "Ontology Learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "prompt-based approaches",
+            "type": "METHOD",
+            "description": "Extracting ontology elements directly from databases or text using LLM prompts.",
+            "aliases": [
+                "Prompt-based approaches"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "fine-tuning llms",
+            "type": "METHOD",
+            "description": "Training LLMs on ontology-engineering corpora to improve precision in domain alignment.",
+            "aliases": [
+                "Fine-tuning LLMs"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "ontology-guided knowledge graphs",
+            "type": "METHOD",
+            "description": "KGs constructed with the guidance of formal ontologies for structured reasoning.",
+            "aliases": [
+                "Ontology-guided Knowledge Graphs"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "precision",
+            "type": "METRIC",
+            "description": "A metric used to evaluate the accuracy of domain alignment in ontology management.",
+            "aliases": [
+                "Precision"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "logical consistency",
+            "type": "LIMITATION",
+            "description": "A challenge in maintaining the logical integrity of generated ontologies.",
+            "aliases": [
+                "Logical consistency"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "hallucinations",
+            "type": "LIMITATION",
+            "description": "The tendency of LLMs to generate inaccurate information in ontology learning.",
+            "aliases": [
+                "Hallucinations"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "vectorrag",
+            "type": "METHOD",
+            "description": "A canonical retrieval-augmented generation pipeline using text chunking, embeddings, and FAISS indexing.",
+            "aliases": [
+                "VectorRAG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "graphrag",
+            "type": "METHOD",
+            "description": "A framework that extends RAG with graph-based summarization and retrieval using entity graphs and community structures.",
+            "aliases": [
+                "GraphRAG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "rigor",
+            "type": "ALGORITHM",
+            "description": "Retrieval-Augmented Iterative Generation of Relational Database Ontologies for constructing ontologies from RDB schemas.",
+            "aliases": [
+                "RIGOR"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "dingo",
+            "type": "DATASET",
+            "description": "An external reference ontology providing context regarding projects, funding, actors, and policies.",
+            "aliases": [
+                "DINGO",
+                "Dingo"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "faiss",
+            "type": "ALGORITHM",
+            "description": "A library for efficient similarity search and clustering of dense vectors.",
+            "aliases": [
+                "FAISS"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "nomic-embed-textv15",
+            "type": "ALGORITHM",
+            "description": "An embedding model used for converting text chunks into vector representations.",
+            "aliases": [
+                "Nomic-embed-text:v1.5"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "recursivecharactertextsplitter",
+            "type": "ALGORITHM",
+            "description": "A tool used for splitting text documents into overlapping chunks.",
+            "aliases": [
+                "RecursiveCharacterTextSplitter"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "database schema alignment",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Aligning data with database schema while reducing redundancy and noise.",
+            "aliases": [
+                "Database schema alignment"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "rigor",
+            "type": "METHOD",
+            "description": "A pipeline designed for ontology-driven text processing and KG construction.",
+            "aliases": [
+                "RIGOR"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "text ontology learning",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Deriving ontologies directly from an unstructured text corpus.",
+            "aliases": [
+                "Text Ontology Learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "llmgraphtransformer",
+            "type": "ALGORITHM",
+            "description": "A module from the LangChain Experimental library used for KG construction.",
+            "aliases": [
+                "LLMGraphTransformer"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "g-retriever",
+            "type": "METHOD",
+            "description": "An existing graph retrieval approach that inspired the custom retriever implementation.",
+            "aliases": [
+                "G-Retriever"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "kg construction framework",
+            "type": "METHOD",
+            "description": "A framework to integrate ontologies with a RAG pipeline by instantiating graph structures from text.",
+            "aliases": [
+                "KG construction framework"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "graph-based retrieval",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Retrieving information from structured graph representations derived from text.",
+            "aliases": [
+                "Graph-based retrieval"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph retrieval",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The challenge of retrieving relevant context from a knowledge graph to inform an LLM while maintaining consistency and interpretability.",
+            "aliases": [
+                "Knowledge Graph Retrieval"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "sentencetransformer",
+            "type": "ALGORITHM",
+            "description": "Used to embed node textual descriptions for similarity matching in a semantic vector space.",
+            "aliases": [
+                "SentenceTransformer"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "prize-collecting steiner tree pcst",
+            "type": "ALGORITHM",
+            "description": "Optimization method used to extract a connected subgraph of relevant nodes and edges.",
+            "aliases": [
+                "Prize-Collecting Steiner Tree (PCST)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "custom retriever pipeline",
+            "type": "METHOD",
+            "description": "A multistep process involving embedding, cosine similarity search, and PCST optimization to select context for LLMs.",
+            "aliases": [
+                "Custom Retriever Pipeline"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "cosine similarity",
+            "type": "METRIC",
+            "description": "Used to identify the top-k most relevant nodes in the semantic vector space.",
+            "aliases": [
+                "Cosine similarity"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "retrieval performance optimization",
+            "type": "LIMITATION",
+            "description": "The authors focus on comparing knowledge graph quality rather than maximizing retriever performance, potentially ignoring fine-tuning improvements.",
+            "aliases": [
+                "Retrieval performance optimization"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph quality assessment",
+            "type": "FUTURE_WORK",
+            "description": "Ensuring performance differences reflect the underlying knowledge graph quality rather than retriever complexity.",
+            "aliases": [
+                "Knowledge graph quality assessment"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "knowledge retrieval and reasoning",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Evaluating the performance of RAG systems in retrieving information from domain-specific documents.",
+            "aliases": [
+                "Knowledge retrieval and reasoning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "manual categorical evaluation framework",
+            "type": "METHOD",
+            "description": "A qualitative assessment method classifying answers into Correct, Incomplete, False/Wrong, or I don't know.",
+            "aliases": [
+                "Manual categorical evaluation framework"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "granterai grant application corpus",
+            "type": "DATASET",
+            "description": "A real-world grant application document covering company mission, technical capacity, and business model.",
+            "aliases": [
+                "Granter.ai grant application corpus"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "question set and ground truth",
+            "type": "DATASET",
+            "description": "A set of 20 domain-specific questions and their corresponding reference answers.",
+            "aliases": [
+                "Question set and ground truth"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "categorical accuracy",
+            "type": "METRIC",
+            "description": "Classification of model outputs into four distinct qualitative performance categories.",
+            "aliases": [
+                "Categorical accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "rag systems",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Evaluation of performance characteristics in knowledge-intensive tasks.",
+            "aliases": [
+                "RAG systems"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "retrieval approaches",
+            "type": "METHOD",
+            "description": "Techniques used within RAG systems to retrieve information.",
+            "aliases": [
+                "retrieval approaches"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "rag performance enhancement",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Improving retrieval accuracy and factual grounding in retrieval-augmented generation systems.",
+            "aliases": [
+                "RAG performance enhancement"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "ontology-guided knowledge graph with chunk information",
+            "type": "METHOD",
+            "description": "A hybrid graph representation that integrates text segments directly into an ontology-constrained graph.",
+            "aliases": [
+                "Ontology-guided Knowledge Graph with chunk information"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "20-question evaluation set",
+            "type": "DATASET",
+            "description": "A test set consisting of 20 questions used to evaluate retrieval and answer accuracy.",
+            "aliases": [
+                "20-question evaluation set"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "answer accuracy",
+            "type": "METRIC",
+            "description": "The percentage of questions correctly answered.",
+            "aliases": [
+                "Answer accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "90 accuracy",
+            "type": "RESULT",
+            "description": "Achieved by GraphRAG and ontology-guided Knowledge Graphs with chunk information.",
+            "aliases": [
+                "90% accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "60 accuracy",
+            "type": "RESULT",
+            "description": "Achieved by the baseline Vector RAG.",
+            "aliases": [
+                "60% accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "relational database ontology-based graph",
+            "type": "LIMITATION",
+            "description": "Performed substantially worse (20% accuracy) without integrated chunk information.",
+            "aliases": [
+                "Relational database ontology-based graph"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "relational database schema stability",
+            "type": "FUTURE_WORK",
+            "description": "Leveraging stable relational schemas for ontology learning to reduce computational costs.",
+            "aliases": [
+                "Relational database schema stability"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "rag pipelines",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Improving the integration of symbolic structures for retrieval-augmented generation systems.",
+            "aliases": [
+                "RAG pipelines"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "text-based ontology learning",
+            "type": "METHOD",
+            "description": "An alternative approach that often requires complex merging frameworks due to redundant or conflicting entities.",
+            "aliases": [
+                "Text-based ontology learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "limited dataset",
+            "type": "DATASET",
+            "description": "The current empirical study used a limited dataset, restricting generalizability.",
+            "aliases": [
+                "Limited dataset"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "validation on larger and diverse corpora",
+            "type": "FUTURE_WORK",
+            "description": "Testing performance across larger datasets to assess generalizability and quantify cost advantages.",
+            "aliases": [
+                "Validation on larger and diverse corpora"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "optimization for diverse industrial settings",
+            "type": "FUTURE_WORK",
+            "description": "Deepening the focus on learning ontologies from relational databases to generalize for diverse industries.",
+            "aliases": [
+                "Optimization for diverse industrial settings"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "generalizability",
+            "type": "LIMITATION",
+            "description": "The study was conducted on a limited dataset, making the broad application of findings uncertain.",
+            "aliases": [
+                "Generalizability"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "ontology engineering",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The process of designing and maintaining ontologies, specifically involving the fine-tuning of large language models.",
+            "aliases": [
+                "Ontology engineering"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "two-step knowledge extraction pipeline",
+            "type": "METHOD",
+            "description": "A pipeline approach that utilizes ontology-based verification for knowledge extraction.",
+            "aliases": [
+                "Two-step knowledge extraction pipeline"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "fine-tuning large language models",
+            "type": "METHOD",
+            "description": "The process of adapting GPT-4 and Mistral for ontology engineering tasks.",
+            "aliases": [
+                "Fine-tuning large language models"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "gpt-4",
+            "type": "ALGORITHM",
+            "description": "A large language model used for comparative analysis in ontology engineering.",
+            "aliases": [
+                "GPT-4"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "mistral",
+            "type": "ALGORITHM",
+            "description": "A large language model used for comparative analysis in ontology engineering.",
+            "aliases": [
+                "Mistral"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "text ontology aligned kg",
+            "type": "METHOD",
+            "description": "A method involving text-based knowledge graph construction aligned with ontologies.",
+            "aliases": [
+                "Text Ontology Aligned KG",
+                "Text ontology aligned KG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "rdb ontology aligned kg",
+            "type": "METHOD",
+            "description": "A method involving relational database knowledge graph construction aligned with ontologies.",
+            "aliases": [
+                "RDB Ontology Aligned KG",
+                "RDB ontology aligned KG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "test_queries_groundtruthtxt",
+            "type": "DATASET",
+            "description": "The ground truth dataset used to evaluate the answers produced by the different methods.",
+            "aliases": [
+                "test_queries_groundtruth.txt"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "query-focused summarization",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The objective of using graph RAG to provide summaries based on specific queries.",
+            "aliases": [
+                "Query-focused summarization"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "rdb ontology aligned kg with chunks",
+            "type": "METHOD",
+            "description": "An extension of the RDB ontology aligned KG method that incorporates data chunking techniques.",
+            "aliases": [
+                "RDB ontology aligned KG (with chunks)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "text ontology aligned kg with chunks",
+            "type": "METHOD",
+            "description": "An extension of the text ontology aligned KG incorporating chunking strategies.",
+            "aliases": [
+                "Text ontology aligned KG (with chunks)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 12
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "source": "ontology-guided knowledge graph construction",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "vector-based rag",
+            "target_type": "ALGORITHM",
+            "description": "The study compares ontology-guided KGs against standard vector retrieval baselines.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "ontology-guided knowledge graph construction",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "graphrag",
+            "target_type": "ALGORITHM",
+            "description": "The study compares ontology-guided KGs against Microsoft's GraphRAG system.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "ontology-guided knowledge graph construction",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "graphrag",
+            "target_type": "METHOD",
+            "description": "The study compares ontology-guided KGs against Microsoft's GraphRAG system.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "granterai grant application dataset",
+            "source_type": "DATASET",
+            "relation": "USED_FOR_EVALUATING",
+            "target": "rag performance",
+            "target_type": "METRIC",
+            "description": "The dataset provided the empirical basis for measuring RAG performance across different models.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "ontology-guided knowledge graph construction",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "rag performance",
+            "target_type": "METRIC",
+            "description": "Ontology-guided KGs are shown to achieve competitive performance compared to state-of-the-art frameworks.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "vector rag",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "granterai grant application dataset",
+            "target_type": "DATASET",
+            "description": "The performance of Vector RAG is measured using this dataset.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "graphrag",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_AGAINST",
+            "target": "granterai grant application dataset",
+            "target_type": "DATASET",
+            "description": "The performance of GraphRAG is measured using this dataset.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "graphrag",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "granterai grant application dataset",
+            "target_type": "DATASET",
+            "description": "The performance of GraphRAG is measured using this dataset.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "retrieval over kgs",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "granterai grant application dataset",
+            "target_type": "DATASET",
+            "description": "The performance of retrieval over various KGs is measured using this dataset.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "vector rag",
+            "source_type": "METHOD",
+            "relation": "MEASURED_BY",
+            "target": "retrieval accuracy",
+            "target_type": "METRIC",
+            "description": "The effectiveness of the method is assessed via retrieval accuracy.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "graphrag",
+            "source_type": "ALGORITHM",
+            "relation": "MEASURED_BY",
+            "target": "reasoning quality",
+            "target_type": "METRIC",
+            "description": "The effectiveness of the method is assessed via reasoning quality.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "graphrag",
+            "source_type": "METHOD",
+            "relation": "MEASURED_BY",
+            "target": "reasoning quality",
+            "target_type": "METRIC",
+            "description": "The effectiveness of the method is assessed via reasoning quality.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "integrating textual chunks into graph structures",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "retrieval accuracy",
+            "target_type": "METRIC",
+            "description": "Directly incorporating text chunks into graphs enhances retrieval performance.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "hybridrag",
+            "source_type": "ALGORITHM",
+            "relation": "OUTPERFORMS",
+            "target": "graph-based rag",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "HybridRAG shows superior accuracy and quality compared to pure graph-based or vector-based approaches.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "ontology extraction from relational databases",
+            "source_type": "METHOD",
+            "relation": "REDUCES",
+            "target": "computational cost",
+            "target_type": "LIMITATION",
+            "description": "Using relational schemas avoids the high cost of repeated LLM inference required by text-based methods.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "rule-based methods",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Used as a method to automate KG construction.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "statistical methods",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Used as a method to automate KG construction.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "llm-driven methods",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Used as a method to automate KG construction.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "accuracy coverage and consistency",
+            "source_type": "METRIC",
+            "relation": "EVALUATES",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Metrics used to evaluate the extraction and learning phases of construction.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "prompt-based approaches",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "ontology learning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Prompt-based approaches automate ontology learning by extracting elements from data.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "fine-tuning llms",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "precision",
+            "target_type": "METRIC",
+            "description": "Fine-tuning on ontology corpora enhances precision in domain alignment.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "ontology-guided knowledge graphs",
+            "source_type": "METHOD",
+            "relation": "SUPPORTS",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Ontology-guided KGs act as a foundational approach to improve KG construction.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "hallucinations",
+            "source_type": "LIMITATION",
+            "relation": "LIMITS",
+            "target": "ontology learning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Hallucinations pose a significant challenge for reliable automated ontology generation.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "vectorrag",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "recursivecharactertextsplitter",
+            "target_type": "ALGORITHM",
+            "description": "Splits documents into text chunks.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "vectorrag",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "nomic-embed-textv15",
+            "target_type": "ALGORITHM",
+            "description": "Embeds text chunks for vector retrieval.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "vectorrag",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "faiss",
+            "target_type": "ALGORITHM",
+            "description": "Indexes embeddings for similarity search.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "rigor",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "dingo",
+            "target_type": "DATASET",
+            "description": "Restricts external reference ontology to DINGO for domain context.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "rigor",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "dingo",
+            "target_type": "DATASET",
+            "description": "Restricts external reference ontology to DINGO for domain context.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "ontology learning",
+            "source_type": "RESEARCH_PROBLEM",
+            "relation": "SOLVED_BY",
+            "target": "rigor",
+            "target_type": "ALGORITHM",
+            "description": "RIGOR provides a method to generate ontologies from RDB schemas.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "ontology learning",
+            "source_type": "RESEARCH_PROBLEM",
+            "relation": "SOLVED_BY",
+            "target": "rigor",
+            "target_type": "METHOD",
+            "description": "RIGOR provides a method to generate ontologies from RDB schemas.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "rigor",
+            "source_type": "ALGORITHM",
+            "relation": "IMPLEMENTS",
+            "target": "text ontology learning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The RIGOR pipeline includes a method for learning ontologies from text.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "rigor",
+            "source_type": "METHOD",
+            "relation": "IMPLEMENTS",
+            "target": "text ontology learning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The RIGOR pipeline includes a method for learning ontologies from text.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "kg construction framework",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "llmgraphtransformer",
+            "target_type": "ALGORITHM",
+            "description": "The framework utilizes the LLMGraphTransformer module for graph instantiation.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "g-retriever",
+            "source_type": "METHOD",
+            "relation": "INSPIRED",
+            "target": "graph-based retrieval",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The custom retriever implementation was inspired by the G-Retriever approach.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "custom retriever pipeline",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "sentencetransformer",
+            "target_type": "ALGORITHM",
+            "description": "The pipeline embeds node descriptions using this model.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "custom retriever pipeline",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "prize-collecting steiner tree pcst",
+            "target_type": "ALGORITHM",
+            "description": "The pipeline applies PCST to extract the final subgraph.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "custom retriever pipeline",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "cosine similarity",
+            "target_type": "METRIC",
+            "description": "The retriever computes this to identify top-k nodes.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "manual categorical evaluation framework",
+            "source_type": "METHOD",
+            "relation": "EVALUATES",
+            "target": "knowledge retrieval and reasoning",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The framework is used to assess the performance of RAG systems on retrieval tasks.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "question set and ground truth",
+            "source_type": "DATASET",
+            "relation": "USED_IN",
+            "target": "manual categorical evaluation framework",
+            "target_type": "METHOD",
+            "description": "The question set provides the input for the evaluation process.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "granterai grant application corpus",
+            "source_type": "DATASET",
+            "relation": "SUPPORTS",
+            "target": "question set and ground truth",
+            "target_type": "DATASET",
+            "description": "The corpus serves as the source for the ground truth answers.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "retrieval approaches",
+            "source_type": "METHOD",
+            "relation": "USED_FOR",
+            "target": "rag systems",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Retrieval approaches are evaluated to determine the performance characteristics of RAG systems.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "ontology-guided knowledge graph with chunk information",
+            "source_type": "METHOD",
+            "relation": "OUTPERFORMS",
+            "target": "vector rag",
+            "target_type": "METHOD",
+            "description": "Hybrid graph representations showed higher accuracy (90%) compared to traditional Vector RAG (60%).",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "ontology-guided knowledge graph with chunk information",
+            "source_type": "METHOD",
+            "relation": "MEASURED_BY",
+            "target": "answer accuracy",
+            "target_type": "METRIC",
+            "description": "The performance was evaluated based on the number of correct answers out of 20.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "ontology extraction from relational databases",
+            "source_type": "METHOD",
+            "relation": "COMPARED_TO",
+            "target": "text-based ontology learning",
+            "target_type": "METHOD",
+            "description": "The paper contrasts the stability and simplicity of RDB-derived ontologies against the complexity of text-based ontology learning.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "limited dataset",
+            "source_type": "DATASET",
+            "relation": "LIMITS",
+            "target": "ontology extraction from relational databases",
+            "target_type": "METHOD",
+            "description": "The limited size of the dataset prevents strong conclusions regarding the generalizability of the proposed method.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "validation on larger and diverse corpora",
+            "source_type": "FUTURE_WORK",
+            "relation": "ADDRESSES",
+            "target": "limited dataset",
+            "target_type": "DATASET",
+            "description": "Future research intends to expand the dataset to overcome the limitations of the current study.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "two-step knowledge extraction pipeline",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The pipeline is designed to address the challenges of knowledge graph construction through verification.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "fine-tuning large language models",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "ontology engineering",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Fine-tuning models like GPT-4 and Mistral is applied to the task of ontology engineering.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "graphrag",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_AGAINST",
+            "target": "test_queries_groundtruthtxt",
+            "target_type": "DATASET",
+            "description": "GraphRAG results are compared against the ground truth dataset.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "graphrag",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "test_queries_groundtruthtxt",
+            "target_type": "DATASET",
+            "description": "GraphRAG results are compared against the ground truth dataset.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "vector rag",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "test_queries_groundtruthtxt",
+            "target_type": "DATASET",
+            "description": "Vector RAG results are compared against the ground truth dataset.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "text ontology aligned kg",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "test_queries_groundtruthtxt",
+            "target_type": "DATASET",
+            "description": "The text-based ontology aligned KG method is evaluated against the ground truth.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "rdb ontology aligned kg",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_AGAINST",
+            "target": "test_queries_groundtruthtxt",
+            "target_type": "DATASET",
+            "description": "The RDB-based ontology aligned KG method is evaluated against the ground truth.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 10
+                }
+            ]
+        }
+    ],
+    "validation_summary": {
+        "total_entities": 103,
+        "unique_entities": 87,
+        "total_relationships": 46,
+        "unique_relationships": 53,
+        "invalid_entities": 0,
+        "invalid_relationships": 0,
+        "unchecked_relationships": 19,
+        "ontology_evolution": {
+            "unknown_entity_types": [],
+            "unknown_relationship_types": [],
+            "normalized_entities": [],
+            "normalized_relationships": [],
+            "new_entity_types": [],
+            "new_relationship_types": [],
+            "rejected_concepts": [],
+            "status": "unchanged"
+        }
+    }
+}

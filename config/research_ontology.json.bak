@@ -1,0 +1,138 @@
+{
+    "entity_types": [
+        "RESEARCH_PROBLEM",
+        "METHOD",
+        "ALGORITHM",
+        "DATASET",
+        "METRIC",
+        "RESULT",
+        "LIMITATION",
+        "FUTURE_WORK"
+    ],
+    "relationship_types": [
+        "ADDRESSES",
+        "APPLIED_TO",
+        "APPLIES_TO",
+        "COMPARED_TO",
+        "EVALUATED_AGAINST",
+        "EVALUATES",
+        "IMPLEMENTS",
+        "IMPROVES",
+        "INSPIRED",
+        "LIMITS",
+        "MEASURED_BY",
+        "OUTPERFORMS",
+        "REDUCES",
+        "SOLVED_BY",
+        "SOLVES",
+        "SUPPORTS",
+        "USED_FOR",
+        "USED_FOR_EVALUATING",
+        "USED_IN",
+        "USES",
+        "EVALUATED_ON",
+        "PART_OF",
+        "LINKS",
+        "COMPONENT_OF",
+        "USED_TO_EVALUATE",
+        "APPLIES",
+        "MEASURES",
+        "PROCESSES",
+        "ENABLES",
+        "USED_BY",
+        "SUFFERS_FROM",
+        "CONTRASTS_WITH",
+        "HAS_LIMITATION",
+        "EVALUATED_BY",
+        "AIMS_TO_EXPAND_TO",
+        "AIMS_TO_INTEGRATE"
+    ],
+    "relationship_aliases": {
+        "APPLIED_TO": "APPLIES_TO",
+        "AIMS_TO_IMPROVE": "IMPROVES",
+        "BASED_ON": "USES",
+        "USES_METRIC": "MEASURED_BY",
+        "MITIGATES": "SOLVES"
+    },
+    "relationship_rules": {
+        "ADDRESSES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM",
+                "FUTURE_WORK"
+            ],
+            "target": [
+                "RESEARCH_PROBLEM",
+                "LIMITATION",
+                "DATASET"
+            ]
+        },
+        "SOLVES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM"
+            ],
+            "target": [
+                "RESEARCH_PROBLEM",
+                "LIMITATION"
+            ]
+        },
+        "SOLVED_BY": {
+            "source": [
+                "RESEARCH_PROBLEM"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM"
+            ]
+        },
+        "USES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM",
+                "DATASET",
+                "METRIC"
+            ]
+        },
+        "MEASURED_BY": {
+            "source": [
+                "METHOD",
+                "ALGORITHM",
+                "RESULT"
+            ],
+            "target": [
+                "METRIC"
+            ]
+        },
+        "EVALUATED_AGAINST": {
+            "source": [
+                "METHOD",
+                "ALGORITHM"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM",
+                "DATASET"
+            ]
+        },
+        "IMPROVES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM",
+                "METRIC",
+                "RESULT",
+                "RESEARCH_PROBLEM"
+            ]
+        }
+    },
+    "entity_definitions": {},
+    "relationship_definitions": {}
+}

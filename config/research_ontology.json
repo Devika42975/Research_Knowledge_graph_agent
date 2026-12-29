@@ -1,0 +1,350 @@
+{
+    "entity_types": [
+        "RESEARCH_PROBLEM",
+        "METHOD",
+        "ALGORITHM",
+        "DATASET",
+        "METRIC",
+        "RESULT",
+        "LIMITATION",
+        "FUTURE_WORK",
+        "HYPERPARAMETER",
+        "MODEL_ARCHITECTURE",
+        "MODEL_COMPONENT",
+        "MODEL",
+        "RESEARCHER",
+        "RESEARCH_TOPIC"
+    ],
+    "relationship_types": [
+        "ADDRESSES",
+        "APPLIED_TO",
+        "APPLIES_TO",
+        "COMPARED_TO",
+        "EVALUATED_AGAINST",
+        "EVALUATES",
+        "IMPLEMENTS",
+        "IMPROVES",
+        "INSPIRED",
+        "LIMITS",
+        "MEASURED_BY",
+        "OUTPERFORMS",
+        "REDUCES",
+        "MITIGATES",
+        "SOLVED_BY",
+        "SOLVES",
+        "SUPPORTS",
+        "USED_FOR",
+        "USED_FOR_EVALUATING",
+        "USED_IN",
+        "USES",
+        "EVALUATED_ON",
+        "PART_OF",
+        "LINKS",
+        "COMPONENT_OF",
+        "USED_TO_EVALUATE",
+        "APPLIES",
+        "MEASURES",
+        "PROCESSES",
+        "ENABLES",
+        "USED_BY",
+        "SUFFERS_FROM",
+        "CONTRASTS_WITH",
+        "HAS_LIMITATION",
+        "EVALUATED_BY",
+        "AIMS_TO_EXPAND_TO",
+        "AIMS_TO_INTEGRATE",
+        "AFFECTS",
+        "BACKBONE_OF",
+        "CONTRIBUTES_TO",
+        "EXTENDS",
+        "INCLUDES",
+        "INSTANCE_OF",
+        "INTEGRATES",
+        "INTEGRATES_INTO",
+        "INTERESTED_IN",
+        "PRE_PROCESSES_FOR",
+        "PROVIDES_INPUT_TO",
+        "RESTRICTS"
+    ],
+    "relationship_aliases": {
+        "APPLIED_TO": "APPLIES_TO",
+        "AIMS_TO_IMPROVE": "IMPROVES",
+        "BASED_ON": "USES",
+        "USES_METRIC": "MEASURED_BY",
+        "ENHANCES": "IMPROVES",
+        "IMPROVES_PERFORMANCE_OF": "IMPROVES",
+        "INSPIRED_BY": "INSPIRED"
+    },
+    "relationship_rules": {
+        "ADDRESSES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM",
+                "FUTURE_WORK"
+            ],
+            "target": [
+                "RESEARCH_PROBLEM",
+                "LIMITATION",
+                "DATASET"
+            ]
+        },
+        "SOLVES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM"
+            ],
+            "target": [
+                "RESEARCH_PROBLEM",
+                "LIMITATION"
+            ]
+        },
+        "SOLVED_BY": {
+            "source": [
+                "RESEARCH_PROBLEM"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM"
+            ]
+        },
+        "USES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM",
+                "MODEL",
+                "MODEL_COMPONENT"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM",
+                "DATASET",
+                "METRIC",
+                "MODEL",
+                "MODEL_ARCHITECTURE",
+                "MODEL_COMPONENT"
+            ]
+        },
+        "MEASURED_BY": {
+            "source": [
+                "METHOD",
+                "ALGORITHM",
+                "RESULT"
+            ],
+            "target": [
+                "METRIC"
+            ]
+        },
+        "EVALUATED_AGAINST": {
+            "source": [
+                "METHOD",
+                "ALGORITHM"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM",
+                "DATASET"
+            ]
+        },
+        "IMPROVES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM"
+            ],
+            "target": [
+                "METHOD",
+                "ALGORITHM",
+                "METRIC",
+                "RESULT",
+                "RESEARCH_PROBLEM"
+            ]
+        },
+        "MITIGATES": {
+            "source": [
+                "METHOD",
+                "ALGORITHM",
+                "MODEL",
+                "MODEL_COMPONENT",
+                "HYPERPARAMETER"
+            ],
+            "target": [
+                "RESEARCH_PROBLEM",
+                "LIMITATION",
+                "METRIC",
+                "RESULT"
+            ]
+        },
+        "AFFECTS": {
+            "source": [
+                "HYPERPARAMETER",
+                "METHOD",
+                "MODEL_COMPONENT"
+            ],
+            "target": [
+                "METHOD",
+                "METRIC",
+                "RESULT",
+                "RESEARCH_PROBLEM",
+                "LIMITATION"
+            ]
+        },
+        "BACKBONE_OF": {
+            "source": [
+                "MODEL_ARCHITECTURE",
+                "MODEL",
+                "ALGORITHM",
+                "METHOD"
+            ],
+            "target": [
+                "ALGORITHM",
+                "MODEL",
+                "MODEL_ARCHITECTURE",
+                "METHOD"
+            ]
+        },
+        "CONTRIBUTES_TO": {
+            "source": [
+                "METHOD",
+                "MODEL_COMPONENT",
+                "RESEARCHER"
+            ],
+            "target": [
+                "RESEARCH_PROBLEM",
+                "RESULT",
+                "MODEL",
+                "MODEL_ARCHITECTURE",
+                "MODEL_COMPONENT",
+                "METHOD",
+                "ALGORITHM"
+            ]
+        },
+        "EXTENDS": {
+            "source": [
+                "ALGORITHM",
+                "METHOD"
+            ],
+            "target": [
+                "ALGORITHM",
+                "METHOD"
+            ]
+        },
+        "INCLUDES": {
+            "source": [
+                "METHOD",
+                "MODEL_ARCHITECTURE"
+            ],
+            "target": [
+                "ALGORITHM",
+                "METHOD",
+                "MODEL_COMPONENT"
+            ]
+        },
+        "INSTANCE_OF": {
+            "source": [
+                "ALGORITHM",
+                "MODEL",
+                "MODEL_ARCHITECTURE",
+                "METHOD"
+            ],
+            "target": [
+                "MODEL_ARCHITECTURE",
+                "MODEL",
+                "METHOD",
+                "ALGORITHM"
+            ]
+        },
+        "INTEGRATES": {
+            "source": [
+                "METHOD",
+                "MODEL_COMPONENT",
+                "MODEL",
+                "ALGORITHM"
+            ],
+            "target": [
+                "ALGORITHM",
+                "METHOD",
+                "MODEL",
+                "MODEL_COMPONENT"
+            ]
+        },
+        "INTEGRATES_INTO": {
+            "source": [
+                "METHOD",
+                "MODEL_COMPONENT",
+                "MODEL",
+                "ALGORITHM"
+            ],
+            "target": [
+                "ALGORITHM",
+                "METHOD",
+                "MODEL",
+                "MODEL_COMPONENT"
+            ]
+        },
+        "INTERESTED_IN": {
+            "source": [
+                "RESEARCHER"
+            ],
+            "target": [
+                "RESEARCH_PROBLEM",
+                "RESEARCH_TOPIC"
+            ]
+        },
+        "PRE_PROCESSES_FOR": {
+            "source": [
+                "METHOD"
+            ],
+            "target": [
+                "ALGORITHM",
+                "DATASET"
+            ]
+        },
+        "PROVIDES_INPUT_TO": {
+            "source": [
+                "DATASET",
+                "METHOD",
+                "RESULT",
+                "MODEL_COMPONENT",
+                "MODEL"
+            ],
+            "target": [
+                "ALGORITHM",
+                "METHOD",
+                "MODEL",
+                "MODEL_ARCHITECTURE"
+            ]
+        },
+        "RESTRICTS": {
+            "source": [
+                "HYPERPARAMETER",
+                "LIMITATION",
+                "METHOD"
+            ],
+            "target": [
+                "ALGORITHM",
+                "METHOD"
+            ]
+        }
+    },
+    "entity_definitions": {
+        "HYPERPARAMETER": "Configuration variables set before the training process to control model behavior.",
+        "MODEL_ARCHITECTURE": "The specific structural configuration or design pattern of a model.",
+        "MODEL_COMPONENT": "A distinct building block or sub-module within a model architecture.",
+        "MODEL": "A trained or described computational model used in a research method or algorithm.",
+        "RESEARCHER": "An individual or group conducting the research.",
+        "RESEARCH_TOPIC": "A broader scientific or engineering area within which the research problem sits."
+    },
+    "relationship_definitions": {
+        "AFFECTS": "Indicates that one entity causes a change in another's behavior or performance.",
+        "BACKBONE_OF": "Indicates a model architecture acts as the fundamental base for another model.",
+        "CONTRIBUTES_TO": "Signifies that a component or method helps achieve a specific research outcome.",
+        "EXTENDS": "Adds functionality or scope to an existing method or algorithm.",
+        "INCLUDES": "Specifies that one entity contains another as a part or component.",
+        "INSTANCE_OF": "Relates an implemented model instance to its generic architecture.",
+        "INTEGRATES": "Combines one method or component into another framework.",
+        "INTEGRATES_INTO": "Moves a sub-entity into a larger, existing system.",
+        "INTERESTED_IN": "Relates a researcher to a research topic.",
+        "PRE_PROCESSES_FOR": "Data processing performed before feeding into an algorithm.",
+        "PROVIDES_INPUT_TO": "Data or result provided as an input for the next stage.",
+        "RESTRICTS": "Limits the scope or operational range of a method or algorithm."
+    }
+}

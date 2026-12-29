@@ -1,0 +1,1737 @@
+{
+    "filename": "KnowledgeGraph.pdf",
+    "total_chunks": 30,
+    "processed_chunks": [
+        {
+            "chunk_id": 1,
+            "page_number": 1,
+            "entities": [
+                {
+                    "name": "Knowledge graph reasoning",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of mining logical rules from existing facts to infer new facts and improve knowledge graph completeness."
+                },
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A knowledge graph reasoning method based on LLM information enhancement and subgraph alignment."
+                },
+                {
+                    "name": "Large language models",
+                    "type": "ALGORITHM",
+                    "description": "Used for generating textual descriptions of graph entities, relationships, and subgraphs to enhance graph information."
+                },
+                {
+                    "name": "Three typical datasets",
+                    "type": "DATASET",
+                    "description": "The benchmark datasets used to evaluate the performance of the LSA method."
+                },
+                {
+                    "name": "Link prediction",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "A specific sub-task or application area for the proposed knowledge graph reasoning method."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "ADDRESSES",
+                    "target": "Knowledge graph reasoning",
+                    "description": "LSA is specifically designed to perform knowledge graph reasoning using LLM-enhanced features."
+                },
+                {
+                    "source": "Large language models",
+                    "relation": "USED_BY",
+                    "target": "LSA",
+                    "description": "LSA utilizes LLMs to generate textual attributes for entities and subgraphs."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "Three typical datasets",
+                    "description": "Performance of LSA is measured using these datasets."
+                }
+            ]
+        },
+        {
+            "chunk_id": 2,
+            "page_number": 1,
+            "entities": [
+                {
+                    "name": "Knowledge graph reasoning",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of mining logic underlying existing edges of knowledge graphs to infer new edges or identify erroneous ones."
+                },
+                {
+                    "name": "Representation learning models",
+                    "type": "METHOD",
+                    "description": "Models that transform logical reasoning processes into semantic vector calculations based on distributed representations."
+                },
+                {
+                    "name": "TransE",
+                    "type": "ALGORITHM",
+                    "description": "A representation learning model used for knowledge graph reasoning."
+                },
+                {
+                    "name": "RotatE",
+                    "type": "ALGORITHM",
+                    "description": "A representation learning model used for knowledge graph reasoning."
+                },
+                {
+                    "name": "DistMult",
+                    "type": "ALGORITHM",
+                    "description": "A representation learning model used for knowledge graph reasoning."
+                },
+                {
+                    "name": "RESCAL",
+                    "type": "ALGORITHM",
+                    "description": "A representation learning model used for knowledge graph reasoning."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "Representation learning models",
+                    "relation": "USED_FOR",
+                    "target": "Knowledge graph reasoning",
+                    "description": "Representation learning models are widely used to perform knowledge graph reasoning tasks."
+                },
+                {
+                    "source": "TransE",
+                    "relation": "INSTANCE_OF",
+                    "target": "Representation learning models",
+                    "description": "TransE is a specific algorithm implementation of representation learning models."
+                },
+                {
+                    "source": "RotatE",
+                    "relation": "INSTANCE_OF",
+                    "target": "Representation learning models",
+                    "description": "RotatE is a specific algorithm implementation of representation learning models."
+                },
+                {
+                    "source": "DistMult",
+                    "relation": "INSTANCE_OF",
+                    "target": "Representation learning models",
+                    "description": "DistMult is a specific algorithm implementation of representation learning models."
+                },
+                {
+                    "source": "RESCAL",
+                    "relation": "INSTANCE_OF",
+                    "target": "Representation learning models",
+                    "description": "RESCAL is a specific algorithm implementation of representation learning models."
+                }
+            ]
+        },
+        {
+            "chunk_id": 3,
+            "page_number": 2,
+            "entities": [
+                {
+                    "name": "Knowledge Graph Reasoning (KGR)",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of performing reasoning over Knowledge Graphs to infer new information."
+                },
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "LLM-enhanced subgraph alignment, a method that leverages LLM-generated descriptions to enhance KG reasoning."
+                },
+                {
+                    "name": "LLM",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Large Language Models used to generate textual descriptions of entities, relationships, and subgraphs for the KG."
+                },
+                {
+                    "name": "Incomplete knowledge utilization",
+                    "type": "LIMITATION",
+                    "description": "Previous models ignore rich textual descriptive information, leading to incomplete knowledge extraction."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "SOLVES",
+                    "target": "Incomplete knowledge utilization",
+                    "description": "LSA addresses the limitation of ignoring textual descriptions by using LLMs to generate and integrate them."
+                },
+                {
+                    "source": "LLM",
+                    "relation": "USED_BY",
+                    "target": "LSA",
+                    "description": "LSA utilizes LLMs to generate textual descriptions for KGs."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "IMPROVES",
+                    "target": "Knowledge Graph Reasoning (KGR)",
+                    "description": "LSA enhances the reasoning performance and accuracy of KGR by incorporating open-world textual information."
+                }
+            ]
+        },
+        {
+            "chunk_id": 4,
+            "page_number": 2,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "LLM-enhanced subgraph alignment method for knowledge graph reasoning."
+                },
+                {
+                    "name": "KGR",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "Knowledge graph reasoning."
+                },
+                {
+                    "name": "KGE",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Knowledge graph embedding model enhanced by LLM features."
+                },
+                {
+                    "name": "Translational Distance Models",
+                    "type": "METHOD",
+                    "description": "KGR models that represent relationships as translations in a vector space."
+                },
+                {
+                    "name": "Semantic Matching Models",
+                    "type": "METHOD",
+                    "description": "KGR models that measure similarity between entities and relations using scoring functions."
+                },
+                {
+                    "name": "GNN-Based Models",
+                    "type": "METHOD",
+                    "description": "KGR models that aggregate information from neighboring entities and relations."
+                },
+                {
+                    "name": "Reasoning Performance",
+                    "type": "METRIC",
+                    "description": "The measure of accuracy and effectiveness of the KGR method."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "SOLVES",
+                    "target": "KGR",
+                    "description": "LSA is a method developed to improve performance in knowledge graph reasoning."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "Reasoning Performance",
+                    "description": "Experimental results demonstrate that LSA achieves good reasoning performance."
+                }
+            ]
+        },
+        {
+            "chunk_id": 5,
+            "page_number": 2,
+            "entities": [
+                {
+                    "name": "GNN-Based Models",
+                    "type": "METHOD",
+                    "description": "Models that leverage Graph Neural Networks to capture relational information and perform reasoning."
+                },
+                {
+                    "name": "RGCN",
+                    "type": "ALGORITHM",
+                    "description": "A GNN-based algorithm designed for multirelational data."
+                },
+                {
+                    "name": "COMPGCN",
+                    "type": "ALGORITHM",
+                    "description": "A GNN-based algorithm designed for multirelational data."
+                },
+                {
+                    "name": "KG representation learning models",
+                    "type": "METHOD",
+                    "description": "Existing approaches for learning representations of Knowledge Graphs."
+                },
+                {
+                    "name": "LLMs",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Large Language Models that existing KG models fail to integrate with."
+                },
+                {
+                    "name": "Lack of textual representation and LLM integration",
+                    "type": "LIMITATION",
+                    "description": "Existing models overlook entity and relation text and do not integrate with state-of-the-art LLMs."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "RGCN",
+                    "relation": "INSTANCE_OF",
+                    "target": "GNN-Based Models",
+                    "description": "RGCN is an example of GNN-based models."
+                },
+                {
+                    "source": "COMPGCN",
+                    "relation": "INSTANCE_OF",
+                    "target": "GNN-Based Models",
+                    "description": "COMPGCN is an example of GNN-based models."
+                },
+                {
+                    "source": "Lack of textual representation and LLM integration",
+                    "relation": "RESTRICTS",
+                    "target": "KG representation learning models",
+                    "description": "This limitation restricts the capabilities of existing KG models."
+                }
+            ]
+        },
+        {
+            "chunk_id": 6,
+            "page_number": 3,
+            "entities": [
+                {
+                    "name": "LLM-assisted KGR",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The integration of Large Language Models with Knowledge Graph Reasoning models to enhance reasoning performance."
+                },
+                {
+                    "name": "QA-GNN",
+                    "type": "METHOD",
+                    "description": "A method that leverages GNNs for question answering."
+                },
+                {
+                    "name": "DRAGON",
+                    "type": "METHOD",
+                    "description": "A method that integrates GNNs with LLMs for improved reasoning."
+                },
+                {
+                    "name": "KD-CoT",
+                    "type": "METHOD",
+                    "description": "A method using knowledge distillation to enhance reasoning performance."
+                },
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A proposed method that unifies LLM-based semantic feature initialization with subgraph-level structural alignment."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A dense graph dataset used for evaluating reasoning performance."
+                },
+                {
+                    "name": "SelfKG",
+                    "type": "METHOD",
+                    "description": "A self-supervised learning framework that mines topological patterns within graphs."
+                },
+                {
+                    "name": "KGRec",
+                    "type": "METHOD",
+                    "description": "A self-supervised learning framework using multihop relational signals."
+                },
+                {
+                    "name": "Contrastive Learning",
+                    "type": "METHOD",
+                    "description": "A technique for learning representations by optimizing the distance between positive and negative sample pairs."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "NELL-995",
+                    "description": "The LSA method demonstrates generalization and reasoning on the NELL-995 dataset."
+                }
+            ]
+        },
+        {
+            "chunk_id": 7,
+            "page_number": 3,
+            "entities": [
+                {
+                    "name": "Contrastive Learning (CL)",
+                    "type": "ALGORITHM",
+                    "description": "A self-supervised learning approach that optimizes an objective function to minimize distances between positive pairs and maximize distances between negative pairs."
+                },
+                {
+                    "name": "Graph CL",
+                    "type": "ALGORITHM",
+                    "description": "An extension of contrastive learning applied to graph-based data to enhance representation learning of nodes, edges, and subgraphs."
+                },
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A method that integrates LLM-generated textual information with structural subgraph data to enhance Knowledge Graph Reasoning (KGR)."
+                },
+                {
+                    "name": "Knowledge Graph Reasoning (KGR)",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of predicting the likelihood of a target relation between entities in a knowledge graph."
+                },
+                {
+                    "name": "Asymmetric strategy",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A component of the LSA method that aligns representations of key subgraphs without requiring negative samples."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "ENHANCES",
+                    "target": "Knowledge Graph Reasoning (KGR)",
+                    "description": "LSA improves KGR by integrating LLM textual information and structural subgraph data."
+                },
+                {
+                    "source": "Asymmetric strategy",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "The asymmetric strategy is a key component introduced by LSA to improve representation alignment."
+                },
+                {
+                    "source": "Graph CL",
+                    "relation": "EXTENDS",
+                    "target": "Contrastive Learning (CL)",
+                    "description": "Graph CL applies the principles of Contrastive Learning to graph-structured data."
+                }
+            ]
+        },
+        {
+            "chunk_id": 8,
+            "page_number": 3,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A method to enhance Knowledge Graph Reasoning (KGR) by leveraging LLM-generated textual information alongside structural subgraph data."
+                },
+                {
+                    "name": "KGR",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "Knowledge Graph Reasoning, the process of inferring new facts and relationships within a knowledge graph."
+                },
+                {
+                    "name": "LLMs",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Large Language Models used to generate textual descriptions for entities, relations, and subgraphs."
+                },
+                {
+                    "name": "KGE model",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Knowledge Graph Embedding model into which enriched representations are integrated."
+                },
+                {
+                    "name": "Subgraph extraction",
+                    "type": "METHOD",
+                    "description": "The initial stage of LSA that focuses on local neighborhoods around head and tail entities."
+                },
+                {
+                    "name": "Feature encoding",
+                    "type": "METHOD",
+                    "description": "The final stage of LSA that integrates textual and structural representations into the KGE model."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "AIMS_TO_IMPROVE",
+                    "target": "KGR",
+                    "description": "LSA is designed to enhance reasoning capabilities in KGs."
+                },
+                {
+                    "source": "LLMs",
+                    "relation": "PROVIDES_INPUT_TO",
+                    "target": "LSA",
+                    "description": "LLMs generate textual information used by the LSA method."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "INTEGRATES_INTO",
+                    "target": "KGE model",
+                    "description": "The LSA method incorporates enriched representations into the KGE model during the feature encoding stage."
+                },
+                {
+                    "source": "Subgraph extraction",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "Subgraph extraction is one of the three key stages of the LSA method."
+                },
+                {
+                    "source": "Feature encoding",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "Feature encoding is the final stage of the LSA method."
+                }
+            ]
+        },
+        {
+            "chunk_id": 9,
+            "page_number": 4,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A KG reasoning method that leverages LLM-generated textual descriptions and subgraph alignment to improve reasoning performance."
+                },
+                {
+                    "name": "KGR",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "Knowledge Graph Reasoning, the task of inferring missing relationships or validating facts in a knowledge graph."
+                },
+                {
+                    "name": "Subgraph Extraction",
+                    "type": "METHOD",
+                    "description": "The process of identifying k-hop neighborhoods around head and tail entities to isolate relevant parts of a KG."
+                },
+                {
+                    "name": "GraIL",
+                    "type": "METHOD",
+                    "description": "A baseline KGR method used as an inspiration for the subgraph extraction process in LSA."
+                },
+                {
+                    "name": "Alignment Loss",
+                    "type": "ALGORITHM",
+                    "description": "A loss function used to optimize the process of ensuring coherence between textual and structural representations."
+                },
+                {
+                    "name": "KGE baseline",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A Knowledge Graph Embedding model that utilizes LLM-generated text as initialization features."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "SOLVES",
+                    "target": "KGR",
+                    "description": "LSA is proposed to improve performance in KGR tasks."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "USES",
+                    "target": "Subgraph Extraction",
+                    "description": "LSA utilizes subgraph extraction to isolate relevant KG information."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "INCLUDES",
+                    "target": "Alignment Loss",
+                    "description": "LSA employs an alignment loss function to optimize representation coherence."
+                },
+                {
+                    "source": "Subgraph Extraction",
+                    "relation": "INSPIRED_BY",
+                    "target": "GraIL",
+                    "description": "The subgraph extraction mechanism in LSA is inspired by the methodology in GraIL."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "INTEGRATES",
+                    "target": "KGE baseline",
+                    "description": "LSA integrates LLM-generated features into the KGE baseline model."
+                }
+            ]
+        },
+        {
+            "chunk_id": 10,
+            "page_number": 4,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A method for text information retrieval and generation using LLM APIs to augment entities, relations, and subgraphs."
+                },
+                {
+                    "name": "LLM API",
+                    "type": "ALGORITHM",
+                    "description": "An interface used by LSA to generate semantic augmentations and textual descriptions for graph components."
+                },
+                {
+                    "name": "Subgraph extraction",
+                    "type": "METHOD",
+                    "description": "A process to retain only entities and relationships related to a target triplet to simplify graph size and constrain the scope for LLM queries."
+                },
+                {
+                    "name": "Semantic augmentation",
+                    "type": "MODEL_COMPONENT",
+                    "description": "The process of generating textual explanations for individual entities and relations using LLM APIs."
+                },
+                {
+                    "name": "Text description for key subgraphs",
+                    "type": "MODEL_COMPONENT",
+                    "description": "The process of restating fact triplets from a k-hop subgraph using LLM APIs."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "USES",
+                    "target": "LLM API",
+                    "description": "LSA leverages LLM APIs to perform information generation tasks."
+                },
+                {
+                    "source": "Subgraph extraction",
+                    "relation": "PRE_PROCESSES_FOR",
+                    "target": "LLM API",
+                    "description": "Subgraph extraction constrains the scope of information to prevent hallucinations in the LLM API."
+                },
+                {
+                    "source": "Semantic augmentation",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "Semantic augmentation is one of the two parts of information generation facilitated by the LLM API in LSA."
+                },
+                {
+                    "source": "Text description for key subgraphs",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "Text description for key subgraphs is one of the two parts of information generation facilitated by the LLM API in LSA."
+                }
+            ]
+        },
+        {
+            "chunk_id": 11,
+            "page_number": 5,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A method that leverages LLMs for feature initialization and updating in Knowledge Graph Embedding (KGE) models."
+                },
+                {
+                    "name": "COMPGCN",
+                    "type": "ALGORITHM",
+                    "description": "A KGE baseline model employed within the LSA framework to learn features based on graph structure."
+                },
+                {
+                    "name": "Confidence Assessment Method",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A technique to address LLM hallucinations by calculating semantic similarity of repeated outputs and setting thresholds."
+                },
+                {
+                    "name": "LLM",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Large Language Models used for generating textual descriptions of subgraphs and initializing entity/relation features."
+                },
+                {
+                    "name": "Hallucination",
+                    "type": "LIMITATION",
+                    "description": "The problem of unreliable output generation in large models."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "USES",
+                    "target": "LLM",
+                    "description": "LSA uses LLMs in a zero-shot manner for feature initialization and subgraph description generation."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "INTEGRATES",
+                    "target": "COMPGCN",
+                    "description": "LSA treats COMPGCN as a KGE baseline to further update features based on KG structure."
+                },
+                {
+                    "source": "Confidence Assessment Method",
+                    "relation": "MITIGATES",
+                    "target": "Hallucination",
+                    "description": "The confidence assessment method is designed to address the hallucination problem in LLM outputs."
+                }
+            ]
+        },
+        {
+            "chunk_id": 12,
+            "page_number": 5,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A method designed based on CompGCN that utilizes LLMs to align structural and textual features for knowledge graph completion."
+                },
+                {
+                    "name": "CompGCN",
+                    "type": "MODEL_ARCHITECTURE",
+                    "description": "The base graph convolutional network architecture upon which the LSA method is built."
+                },
+                {
+                    "name": "TransE",
+                    "type": "ALGORITHM",
+                    "description": "A knowledge graph embedding decoder used in the LSA method to compute basic loss."
+                },
+                {
+                    "name": "Alignment loss",
+                    "type": "METRIC",
+                    "description": "An objective function component using MSE to minimize the difference between structural and textual subgraph embeddings."
+                },
+                {
+                    "name": "Loverall",
+                    "type": "METRIC",
+                    "description": "The total optimization objective combining basic loss and alignment loss."
+                },
+                {
+                    "name": "Knowledge Graph Completion",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of predicting missing triplets in a knowledge graph."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "BASED_ON",
+                    "target": "CompGCN",
+                    "description": "LSA is designed based on the CompGCN architecture."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "USES",
+                    "target": "TransE",
+                    "description": "LSA adopts TransE as the decoder for computing basic loss."
+                },
+                {
+                    "source": "Alignment loss",
+                    "relation": "COMPONENT_OF",
+                    "target": "Loverall",
+                    "description": "Alignment loss is a part of the total optimization objective."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "ADDRESSES",
+                    "target": "Knowledge Graph Completion",
+                    "description": "LSA aims to predict triplet scores for knowledge graph completion."
+                }
+            ]
+        },
+        {
+            "chunk_id": 13,
+            "page_number": 6,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "MODEL",
+                    "description": "A KG reasoning model based on information enhancement and subgraph alignment."
+                },
+                {
+                    "name": "FB15k-237",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset for link prediction tasks derived from the Freebase knowledge base."
+                },
+                {
+                    "name": "WN18RR",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset for link prediction tasks derived from the WordNet database."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset for link prediction tasks."
+                },
+                {
+                    "name": "MRR",
+                    "type": "METRIC",
+                    "description": "Mean Reciprocal Rank used to evaluate link prediction performance."
+                },
+                {
+                    "name": "Hits@N",
+                    "type": "METRIC",
+                    "description": "A metric used to measure the proportion of correct entities ranked in the top N."
+                },
+                {
+                    "name": "LLM Enhancement",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Module providing information enhancement using LLM-generated features."
+                },
+                {
+                    "name": "SA",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Subgraph Alignment module for reasoning."
+                },
+                {
+                    "name": "Computational complexity",
+                    "type": "METRIC",
+                    "description": "Analyzed as O(Ek + Nfd) to demonstrate scalability."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "LSA model performance is evaluated using the FB15k-237 dataset."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "WN18RR",
+                    "description": "LSA model performance is evaluated using the WN18RR dataset."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "NELL-995",
+                    "description": "LSA model performance is evaluated using the NELL-995 dataset."
+                },
+                {
+                    "source": "LLM Enhancement",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "The LLM Enhancement module is a core component of the LSA model."
+                },
+                {
+                    "source": "SA",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "The Subgraph Alignment (SA) module is a core component of the LSA model."
+                }
+            ]
+        },
+        {
+            "chunk_id": 14,
+            "page_number": 6,
+            "entities": [
+                {
+                    "name": "FB15k-237",
+                    "type": "DATASET",
+                    "description": "A knowledge base dataset derived from FB15k by removing inverse relations."
+                },
+                {
+                    "name": "WN18RR",
+                    "type": "DATASET",
+                    "description": "A knowledge base dataset derived from WN18 to eliminate test leakage from redundant inverse relationships."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A subset of the NELL knowledge base used for KG construction and completion."
+                },
+                {
+                    "name": "TransE",
+                    "type": "ALGORITHM",
+                    "description": "A model that interprets low-dimensional embeddings as translations."
+                },
+                {
+                    "name": "DistMult",
+                    "type": "ALGORITHM",
+                    "description": "A model using dot products of real-valued vectors for multirelational modeling."
+                },
+                {
+                    "name": "RESCAL",
+                    "type": "ALGORITHM",
+                    "description": "A collective learning model using matrix multiplication for multirelational data."
+                },
+                {
+                    "name": "ComplEX",
+                    "type": "ALGORITHM",
+                    "description": "A model using complex vector embeddings to capture interactions in KG link prediction."
+                },
+                {
+                    "name": "ConvE",
+                    "type": "ALGORITHM",
+                    "description": "A model applying 2-D CNNs to learn multilayer entity embeddings."
+                },
+                {
+                    "name": "RGCN",
+                    "type": "ALGORITHM",
+                    "description": "A graph convolutional network framework for multirelational graph data."
+                },
+                {
+                    "name": "KBGAT",
+                    "type": "ALGORITHM",
+                    "description": "An attention-based embedding model for relation prediction in KGs."
+                },
+                {
+                    "name": "COMPGCN",
+                    "type": "ALGORITHM",
+                    "description": "A composite multirelational graph convolutional network."
+                },
+                {
+                    "name": "KG construction",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of building knowledge graphs."
+                },
+                {
+                    "name": "KG completion",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of inferring missing information in knowledge graphs."
+                },
+                {
+                    "name": "Link prediction",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "Predicting unknown relations between entities in a graph."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "TransE",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "DistMult",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "RESCAL",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "ComplEX",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "ConvE",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "RGCN",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "KBGAT",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "COMPGCN",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "Model evaluated on the dataset."
+                },
+                {
+                    "source": "RGCN",
+                    "relation": "APPLIED_TO",
+                    "target": "Link prediction",
+                    "description": "Model is used for the link prediction task."
+                },
+                {
+                    "source": "KBGAT",
+                    "relation": "APPLIED_TO",
+                    "target": "Link prediction",
+                    "description": "Model is used for the link prediction task."
+                }
+            ]
+        },
+        {
+            "chunk_id": 15,
+            "page_number": 6,
+            "entities": [
+                {
+                    "name": "COMPGCN",
+                    "type": "ALGORITHM",
+                    "description": "A composite multirelational graph convolutional network model designed for relation prediction in knowledge graphs."
+                },
+                {
+                    "name": "Relation prediction",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of predicting missing links or relations between entities in a knowledge graph."
+                },
+                {
+                    "name": "Node and relation attention mechanisms",
+                    "type": "MODEL_COMPONENT",
+                    "description": "Components used to dynamically weight neighbor information to optimize entity embeddings."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "COMPGCN",
+                    "relation": "APPLIED_TO",
+                    "target": "Relation prediction",
+                    "description": "COMPGCN is used to address the task of relation prediction in KGs."
+                },
+                {
+                    "source": "Node and relation attention mechanisms",
+                    "relation": "USED_BY",
+                    "target": "COMPGCN",
+                    "description": "COMPGCN employs node and relation attention mechanisms to optimize embeddings."
+                }
+            ]
+        },
+        {
+            "chunk_id": 16,
+            "page_number": 7,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "ALGORITHM",
+                    "description": "A model that learns vector representations for nodes and relations to achieve accurate relational reasoning and node representation learning."
+                },
+                {
+                    "name": "COMPGCN",
+                    "type": "ALGORITHM",
+                    "description": "An existing KGE encoder model used as a benchmark for parameter settings."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A dense knowledge graph dataset used for evaluating link prediction performance."
+                },
+                {
+                    "name": "WN18RR",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset for link prediction mentioned for comparison."
+                },
+                {
+                    "name": "MRR",
+                    "type": "METRIC",
+                    "description": "Mean reciprocal rank used to evaluate the effectiveness of the ranking-based model."
+                },
+                {
+                    "name": "Hits@N",
+                    "type": "METRIC",
+                    "description": "A metric measuring the proportion of correct entities ranked in the top N."
+                },
+                {
+                    "name": "Link Prediction",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The task of predicting missing relationships between entities in a knowledge graph."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "NELL-995",
+                    "description": "LSA demonstrated significant performance improvements on this dataset."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "USES_METRIC",
+                    "target": "MRR",
+                    "description": "LSA performance is measured using mean reciprocal rank."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "USES_METRIC",
+                    "target": "Hits@N",
+                    "description": "LSA performance is measured using Hits@N."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "COMPARED_TO",
+                    "target": "COMPGCN",
+                    "description": "Parameter settings of the KGE encoder in LSA are kept consistent with COMPGCN."
+                }
+            ]
+        },
+        {
+            "chunk_id": 17,
+            "page_number": 7,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A proposed model incorporating LLM enhancement and SA modules for Knowledge Graph Reasoning (KGR)."
+                },
+                {
+                    "name": "COMPGCN",
+                    "type": "METHOD",
+                    "description": "A KGE baseline model used for performance comparison."
+                },
+                {
+                    "name": "WN18RR",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset used to evaluate KGR performance."
+                },
+                {
+                    "name": "FB15k-237",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset used to evaluate KGR performance."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset used to evaluate KGR performance."
+                },
+                {
+                    "name": "MRR",
+                    "type": "METRIC",
+                    "description": "Mean Reciprocal Rank performance metric."
+                },
+                {
+                    "name": "Hits@1",
+                    "type": "METRIC",
+                    "description": "The proportion of correct entities ranked in the first position."
+                },
+                {
+                    "name": "Hits@3",
+                    "type": "METRIC",
+                    "description": "The proportion of correct entities ranked in the top three positions."
+                },
+                {
+                    "name": "Hits@10",
+                    "type": "METRIC",
+                    "description": "The proportion of correct entities ranked in the top ten positions."
+                },
+                {
+                    "name": "LLM enhancement module",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A submodule within LSA that leverages textual information."
+                },
+                {
+                    "name": "SA module",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A submodule within LSA contributing to inference performance."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "OUTPERFORMS",
+                    "target": "COMPGCN",
+                    "description": "LSA achieved a cumulative improvement of 21.0% over COMPGCN."
+                },
+                {
+                    "source": "LLM enhancement module",
+                    "relation": "CONTRIBUTES_TO",
+                    "target": "LSA",
+                    "description": "The module enhances the inference performance of the LSA model."
+                },
+                {
+                    "source": "SA module",
+                    "relation": "CONTRIBUTES_TO",
+                    "target": "LSA",
+                    "description": "The module contributes positively to the inference performance of the LSA model."
+                }
+            ]
+        },
+        {
+            "chunk_id": 18,
+            "page_number": 8,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A framework for KG reasoning based on information enhancement and subgraph alignment."
+                },
+                {
+                    "name": "LLM enhancement module",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A module in LSA that utilizes LLMs to enhance entity and subgraph descriptions."
+                },
+                {
+                    "name": "SA module",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A subgraph alignment module within the LSA framework."
+                },
+                {
+                    "name": "WN18RR",
+                    "type": "DATASET",
+                    "description": "A knowledge graph benchmark dataset used for performance evaluation."
+                },
+                {
+                    "name": "FB15K-237",
+                    "type": "DATASET",
+                    "description": "A knowledge graph benchmark dataset used for performance evaluation."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A knowledge graph benchmark dataset used for evaluating model performance."
+                },
+                {
+                    "name": "MRR",
+                    "type": "METRIC",
+                    "description": "Mean Reciprocal Rank, used to evaluate model performance."
+                },
+                {
+                    "name": "Hits@N",
+                    "type": "METRIC",
+                    "description": "A performance metric measuring the proportion of correct entities in the top N rankings."
+                },
+                {
+                    "name": "GS-KGC",
+                    "type": "METHOD",
+                    "description": "A baseline KG reasoning model used for comparison."
+                },
+                {
+                    "name": "SATKGC",
+                    "type": "METHOD",
+                    "description": "A baseline KG reasoning model used for comparison."
+                },
+                {
+                    "name": "GLTW",
+                    "type": "METHOD",
+                    "description": "A baseline KG reasoning model used for comparison."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LLM enhancement module",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "The LLM enhancement module is a core component of the LSA framework."
+                },
+                {
+                    "source": "SA module",
+                    "relation": "PART_OF",
+                    "target": "LSA",
+                    "description": "The SA module is a core component of the LSA framework."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "IMPROVES_PERFORMANCE_OF",
+                    "target": "GS-KGC",
+                    "description": "LSA integration improves the MRR performance of GS-KGC."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "IMPROVES_PERFORMANCE_OF",
+                    "target": "SATKGC",
+                    "description": "LSA integration improves the MRR performance of SATKGC."
+                }
+            ]
+        },
+        {
+            "chunk_id": 19,
+            "page_number": 8,
+            "entities": [],
+            "relationships": []
+        },
+        {
+            "chunk_id": 20,
+            "page_number": 9,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "An LLM-based framework for generating textual descriptions for entities and subgraphs for downstream tasks."
+                },
+                {
+                    "name": "FB15k-237",
+                    "type": "DATASET",
+                    "description": "A knowledge graph dataset used for evaluating the performance of the LSA model."
+                },
+                {
+                    "name": "WN18RR",
+                    "type": "DATASET",
+                    "description": "A knowledge graph dataset used for evaluating the adaptability of the LSA model to different LLMs."
+                },
+                {
+                    "name": "ChatGPT",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A large language model utilized by the LSA framework to generate textual descriptions."
+                },
+                {
+                    "name": "DeepSeek",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A large language model utilized by the LSA framework to generate textual descriptions."
+                },
+                {
+                    "name": "Prompt sensitivity",
+                    "type": "LIMITATION",
+                    "description": "The authors noted a lack of quantitative analysis on the actual impact of different prompts on model performance."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "The LSA model performance was measured using the FB15k-237 dataset."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "WN18RR",
+                    "description": "The LSA model adaptability was tested using the WN18RR dataset."
+                },
+                {
+                    "source": "ChatGPT",
+                    "relation": "COMPONENT_OF",
+                    "target": "LSA",
+                    "description": "ChatGPT is used as a foundational LLM within the LSA framework."
+                },
+                {
+                    "source": "DeepSeek",
+                    "relation": "COMPONENT_OF",
+                    "target": "LSA",
+                    "description": "DeepSeek is used as a foundational LLM within the LSA framework."
+                }
+            ]
+        },
+        {
+            "chunk_id": 21,
+            "page_number": 10,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A framework for knowledge graph reasoning based on information enhancement and subgraph alignment."
+                },
+                {
+                    "name": "CompGCN",
+                    "type": "ALGORITHM",
+                    "description": "A GNN backbone architecture used as an encoder in the LSA method."
+                },
+                {
+                    "name": "RGCN",
+                    "type": "ALGORITHM",
+                    "description": "A GNN backbone architecture used as an encoder in the LSA method."
+                },
+                {
+                    "name": "FB15k-237",
+                    "type": "DATASET",
+                    "description": "A knowledge graph dataset used for case studies and performance evaluation."
+                },
+                {
+                    "name": "KGR",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "Knowledge Graph Reasoning."
+                },
+                {
+                    "name": "Confidence assessment method",
+                    "type": "MODEL_COMPONENT",
+                    "description": "A mechanism within LSA to detect hallucinations and improve factual reliability."
+                },
+                {
+                    "name": "k",
+                    "type": "HYPERPARAMETER",
+                    "description": "The key subgraph hop number parameter in LSA."
+                },
+                {
+                    "name": "alpha",
+                    "type": "HYPERPARAMETER",
+                    "description": "The tradeoff hyperparameter in LSA."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "CompGCN",
+                    "relation": "BACKBONE_OF",
+                    "target": "LSA",
+                    "description": "CompGCN serves as a GNN backbone for the LSA method."
+                },
+                {
+                    "source": "RGCN",
+                    "relation": "BACKBONE_OF",
+                    "target": "LSA",
+                    "description": "RGCN serves as a GNN backbone for the LSA method."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "APPLIED_TO",
+                    "target": "KGR",
+                    "description": "LSA is designed to improve performance in Knowledge Graph Reasoning tasks."
+                },
+                {
+                    "source": "Confidence assessment method",
+                    "relation": "COMPONENT_OF",
+                    "target": "LSA",
+                    "description": "The confidence assessment method is a functional part of the LSA framework."
+                }
+            ]
+        },
+        {
+            "chunk_id": 22,
+            "page_number": 10,
+            "entities": [
+                {
+                    "name": "k",
+                    "type": "MODEL_COMPONENT",
+                    "description": "The key subgraph neighborhood hop number hyperparameter."
+                },
+                {
+                    "name": "alpha",
+                    "type": "MODEL_COMPONENT",
+                    "description": "The tradeoff hyperparameter in the loss function."
+                },
+                {
+                    "name": "FB15K-237",
+                    "type": "DATASET",
+                    "description": "A knowledge graph dataset containing 237 relations and 310,116 triplets."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A dataset used for sensitivity analysis of the alpha hyperparameter."
+                },
+                {
+                    "name": "Link prediction",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "The core objective task of the model."
+                },
+                {
+                    "name": "Recall",
+                    "type": "METRIC",
+                    "description": "A performance metric used to evaluate the model."
+                },
+                {
+                    "name": "Semantic noise",
+                    "type": "LIMITATION",
+                    "description": "The introduction of irrelevant data nodes when the subgraph neighborhood hop number k is too large."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "k",
+                    "relation": "AFFECTS",
+                    "target": "Recall",
+                    "description": "Increasing k improves recall initially but leads to drops when k > 5 due to semantic noise."
+                },
+                {
+                    "source": "alpha",
+                    "relation": "AFFECTS",
+                    "target": "Link prediction",
+                    "description": "Increasing alpha disrupts the balance between the contrastive loss and link prediction task loss, leading to suboptimal learning."
+                }
+            ]
+        },
+        {
+            "chunk_id": 23,
+            "page_number": 11,
+            "entities": [
+                {
+                    "name": "LSA",
+                    "type": "METHOD",
+                    "description": "A knowledge graph reasoning (KGR) method that utilizes language model enhancement and subgraph alignment."
+                },
+                {
+                    "name": "FB15k-237",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset used for knowledge graph reasoning tasks, characterized as sparse with complex relational patterns."
+                },
+                {
+                    "name": "WN18RR",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset used for knowledge graph reasoning tasks."
+                },
+                {
+                    "name": "NELL-995",
+                    "type": "DATASET",
+                    "description": "A benchmark dataset used for knowledge graph reasoning tasks."
+                },
+                {
+                    "name": "Convergence Speed",
+                    "type": "METRIC",
+                    "description": "The rate at which the model loss decreases and reaches stability during training."
+                },
+                {
+                    "name": "Transferability",
+                    "type": "FUTURE_WORK",
+                    "description": "Exploring the application of LSA modules to other baseline knowledge graph representation learning models."
+                },
+                {
+                    "name": "Multi-modal Integration",
+                    "type": "FUTURE_WORK",
+                    "description": "Incorporating textual, visual, or temporal data to enhance reasoning performance."
+                },
+                {
+                    "name": "Multi-LLM Integration",
+                    "type": "FUTURE_WORK",
+                    "description": "Reducing reliance on a single LLM by using complementary outputs from models like GPT-4 and Claude."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "FB15k-237",
+                    "description": "The LSA model was evaluated on the FB15k-237 dataset to assess its convergence behavior."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "WN18RR",
+                    "description": "The LSA model showed fast convergence speed on the WN18RR dataset."
+                },
+                {
+                    "source": "LSA",
+                    "relation": "EVALUATED_ON",
+                    "target": "NELL-995",
+                    "description": "The LSA model showed fast convergence speed on the NELL-995 dataset."
+                }
+            ]
+        },
+        {
+            "chunk_id": 24,
+            "page_number": 11,
+            "entities": [
+                {
+                    "name": "Multi-LLM integration",
+                    "type": "FUTURE_WORK",
+                    "description": "Exploration of integrating multiple LLMs like GPT-4 and Claude to reduce reliance on a single model."
+                },
+                {
+                    "name": "Multimodal knowledge graph reasoning",
+                    "type": "FUTURE_WORK",
+                    "description": "Extending the model to incorporate image information using pretrained vision models for richer entity and relation features."
+                }
+            ],
+            "relationships": []
+        },
+        {
+            "chunk_id": 25,
+            "page_number": 12,
+            "entities": [
+                {
+                    "name": "KG Reasoning based on information enhancement and subgraph alignment",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "A research area focused on improving knowledge graph reasoning capabilities."
+                },
+                {
+                    "name": "Position-aware relational transformer",
+                    "type": "METHOD",
+                    "description": "A knowledge graph embedding method using relational transformers."
+                },
+                {
+                    "name": "TransE",
+                    "type": "METHOD",
+                    "description": "Translating embeddings for modeling multi-relational data."
+                },
+                {
+                    "name": "RotatE",
+                    "type": "METHOD",
+                    "description": "Knowledge graph embedding by relational rotation in complex space."
+                },
+                {
+                    "name": "CompGCN",
+                    "type": "METHOD",
+                    "description": "Composition-based multi-relational graph convolutional networks."
+                },
+                {
+                    "name": "MGEL",
+                    "type": "METHOD",
+                    "description": "Multigrained representation analysis and ensemble learning for text moderation."
+                },
+                {
+                    "name": "Large Language Models",
+                    "type": "METHOD",
+                    "description": "General purpose models assessed for their reasoning and evaluation capabilities."
+                }
+            ],
+            "relationships": []
+        },
+        {
+            "chunk_id": 26,
+            "page_number": 12,
+            "entities": [
+                {
+                    "name": "Quaternion knowledge graph embeddings",
+                    "type": "ALGORITHM",
+                    "description": "Knowledge graph embedding method using quaternions."
+                },
+                {
+                    "name": "Dual quaternion knowledge graph embeddings",
+                    "type": "ALGORITHM",
+                    "description": "Knowledge graph embedding method using dual quaternions."
+                },
+                {
+                    "name": "Hierarchy-aware knowledge graph embeddings",
+                    "type": "ALGORITHM",
+                    "description": "Method for link prediction that incorporates hierarchy awareness."
+                },
+                {
+                    "name": "Complex embeddings",
+                    "type": "ALGORITHM",
+                    "description": "Method for simple link prediction using complex numbers."
+                },
+                {
+                    "name": "Convolutional 2D knowledge graph embeddings",
+                    "type": "ALGORITHM",
+                    "description": "Method using 2D convolutions for knowledge graph embeddings."
+                },
+                {
+                    "name": "Graph convolutional networks",
+                    "type": "ALGORITHM",
+                    "description": "Method for modeling relational data using graph convolutions."
+                },
+                {
+                    "name": "VisionLLM",
+                    "type": "ALGORITHM",
+                    "description": "A large language model acting as an open-ended decoder for vision-centric tasks."
+                },
+                {
+                    "name": "MYCRUNCHGPT",
+                    "type": "ALGORITHM",
+                    "description": "An LLM-assisted framework for scientific machine learning."
+                },
+                {
+                    "name": "Urban generative intelligence (UGI)",
+                    "type": "METHOD",
+                    "description": "A foundational platform for agents in an embodied city environment."
+                },
+                {
+                    "name": "Think-on-graph",
+                    "type": "ALGORITHM",
+                    "description": "A method for deep and responsible reasoning of LLMs on knowledge graphs."
+                },
+                {
+                    "name": "KG-LLM",
+                    "type": "ALGORITHM",
+                    "description": "A knowledge graph large language model for link prediction."
+                }
+            ],
+            "relationships": []
+        },
+        {
+            "chunk_id": 27,
+            "page_number": 12,
+            "entities": [
+                {
+                    "name": "QA-GNN",
+                    "type": "ALGORITHM",
+                    "description": "An approach for reasoning with language models and knowledge graphs for question answering."
+                },
+                {
+                    "name": "SelfKG",
+                    "type": "ALGORITHM",
+                    "description": "A self-supervised entity alignment method for knowledge graphs."
+                },
+                {
+                    "name": "KnowledgeNavigator",
+                    "type": "METHOD",
+                    "description": "Leverages large language models for enhanced reasoning over knowledge graphs."
+                },
+                {
+                    "name": "Knowledge-driven CoT",
+                    "type": "METHOD",
+                    "description": "An approach for exploring faithful reasoning in LLMs for knowledge-intensive question answering."
+                }
+            ],
+            "relationships": []
+        },
+        {
+            "chunk_id": 28,
+            "page_number": 12,
+            "entities": [
+                {
+                    "name": "Cross-modal knowledge graph contrastive learning for machine learning method recommendation",
+                    "type": "METHOD",
+                    "description": "A contrastive learning method for recommending machine learning methods using knowledge graphs."
+                },
+                {
+                    "name": "Contrastive multi-modal knowledge graph representation learning",
+                    "type": "METHOD",
+                    "description": "A method for learning representations in multi-modal knowledge graphs using contrastive learning."
+                },
+                {
+                    "name": "CLINE",
+                    "type": "METHOD",
+                    "description": "Contrastive learning with semantic negative examples for natural language understanding."
+                },
+                {
+                    "name": "Sequence-to-sequence contrastive learning for text recognition",
+                    "type": "METHOD",
+                    "description": "A contrastive learning approach applied to sequence-to-sequence models for text recognition."
+                },
+                {
+                    "name": "Fast semi-supervised learning with optimal bipartite graph",
+                    "type": "METHOD",
+                    "description": "A semi-supervised learning approach using optimal bipartite graphs for efficiency."
+                },
+                {
+                    "name": "Learning deep representations by mutual information estimation and maximization",
+                    "type": "METHOD",
+                    "description": "A framework for learning deep representations by maximizing mutual information."
+                }
+            ],
+            "relationships": []
+        },
+        {
+            "chunk_id": 29,
+            "page_number": 13,
+            "entities": [
+                {
+                    "name": "MERIt",
+                    "type": "ALGORITHM",
+                    "description": "Meta-path guided contrastive learning for logical reasoning."
+                },
+                {
+                    "name": "Deep graph contrastive representation learning",
+                    "type": "METHOD",
+                    "description": "A framework for learning graph representations using contrastive learning."
+                },
+                {
+                    "name": "Deep graph clustering via dual correlation reduction",
+                    "type": "ALGORITHM",
+                    "description": "A method for clustering graphs by reducing dual correlations."
+                },
+                {
+                    "name": "Simple contrastive graph clustering",
+                    "type": "ALGORITHM",
+                    "description": "A simplified approach to contrastive learning for graph clustering tasks."
+                },
+                {
+                    "name": "Graph Barlow Twins",
+                    "type": "ALGORITHM",
+                    "description": "A self-supervised representation learning framework for graphs."
+                },
+                {
+                    "name": "Knowledge graph contrastive learning for recommendation",
+                    "type": "METHOD",
+                    "description": "Applying contrastive learning to knowledge graphs for recommendation systems."
+                },
+                {
+                    "name": "LightGCL",
+                    "type": "ALGORITHM",
+                    "description": "A simple and effective graph contrastive learning method for recommendation."
+                },
+                {
+                    "name": "DeepPath",
+                    "type": "ALGORITHM",
+                    "description": "A reinforcement learning method for knowledge graph reasoning."
+                },
+                {
+                    "name": "Kernel learning",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "A field of study concerning the learning of kernel functions."
+                },
+                {
+                    "name": "Multiview clustering",
+                    "type": "RESEARCH_PROBLEM",
+                    "description": "A clustering technique that integrates information from multiple data views."
+                }
+            ],
+            "relationships": []
+        },
+        {
+            "chunk_id": 30,
+            "page_number": 13,
+            "entities": [
+                {
+                    "name": "Ke Liang",
+                    "type": "RESEARCHER",
+                    "description": "Lecturer at NUDT with research interests in graph learning, knowledge representation, and multiview clustering."
+                },
+                {
+                    "name": "Xinwang Liu",
+                    "type": "RESEARCHER",
+                    "description": "Professor at NUDT with research interests in kernel learning and unsupervised feature learning."
+                },
+                {
+                    "name": "Yuping Lai",
+                    "type": "RESEARCHER",
+                    "description": "Associate Professor at Beijing University of Posts and Telecommunications with research interests in information security, machine learning, and data mining."
+                },
+                {
+                    "name": "Multiview clustering",
+                    "type": "RESEARCH_TOPIC",
+                    "description": "A field of study involving the integration of information from multiple views or sources."
+                },
+                {
+                    "name": "Kernel learning",
+                    "type": "RESEARCH_TOPIC",
+                    "description": "A machine learning technique involving the use of kernel methods."
+                }
+            ],
+            "relationships": [
+                {
+                    "source": "Ke Liang",
+                    "relation": "INTERESTED_IN",
+                    "target": "Multiview clustering",
+                    "description": "Ke Liang lists multiview clustering as a research interest."
+                },
+                {
+                    "source": "Xinwang Liu",
+                    "relation": "INTERESTED_IN",
+                    "target": "Kernel learning",
+                    "description": "Xinwang Liu lists kernel learning as a research interest."
+                }
+            ]
+        }
+    ]
+}

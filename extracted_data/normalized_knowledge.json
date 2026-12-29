@@ -1,0 +1,3092 @@
+{
+    "filename": "research_paper.pdf",
+    "total_chunks": null,
+    "processed_chunks": 30,
+    "entities": [
+        {
+            "name": "knowledge graph construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of storing and representing knowledge of the objective world in a structured form with challenges in semantic understanding and precision.",
+            "aliases": [
+                "Knowledge Graph Construction",
+                "Knowledge graph construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                },
+                {
+                    "chunk_id": 29,
+                    "page_number": 12
+                }
+            ]
+        },
+        {
+            "name": "ackg-llm",
+            "type": "METHOD",
+            "description": "An adaptive framework that leverages LLM generation capabilities and latent relational semantic information of triples.",
+            "aliases": [
+                "ACKG-LLM"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                },
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "triple extraction semantic embedding and normalization",
+            "type": "ALGORITHM",
+            "description": "A unified pipeline consisting of three subtasks for knowledge graph construction.",
+            "aliases": [
+                "Triple extraction, semantic embedding, and normalization"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "rebel",
+            "type": "DATASET",
+            "description": "A dataset used for evaluating knowledge graph construction performance.",
+            "aliases": [
+                "REBEL"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "wiki-nre",
+            "type": "DATASET",
+            "description": "A dataset used for evaluating knowledge graph construction performance.",
+            "aliases": [
+                "WiKi-NRE",
+                "Wiki-NRE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "performance compared to representative methods",
+            "type": "RESULT",
+            "description": "ACKG-LLM performs favorably against representative methods on selected datasets.",
+            "aliases": [
+                "Performance compared to representative methods"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "llm input length constraints",
+            "type": "LIMITATION",
+            "description": "Challenges posed by the reliance on embedding schema layers into LLMs.",
+            "aliases": [
+                "LLM input length constraints"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph kg construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The process of building knowledge bases through either top-down or bottom-up methods to support applications like search recommendation, intelligent assistants, and reasoned decision-making.",
+            "aliases": [
+                "Knowledge Graph (KG) Construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "top-down kg construction",
+            "type": "METHOD",
+            "description": "A method starting from the design of the schema layer and subsequently populating the data layer.",
+            "aliases": [
+                "Top-down KG construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "bottom-up kg construction",
+            "type": "METHOD",
+            "description": "A method to extract entities and relations from data and build the schema layer through a data-driven approach.",
+            "aliases": [
+                "Bottom-up KG construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "wikidata",
+            "type": "DATASET",
+            "description": "A collaborative multilingual knowledge graph integrating structured knowledge from Wikimedia projects.",
+            "aliases": [
+                "Wikidata"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "dbpedia",
+            "type": "DATASET",
+            "description": "A knowledge graph focusing on information extracted from Wikipedia.",
+            "aliases": [
+                "DBpedia"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "yago",
+            "type": "DATASET",
+            "description": "A knowledge graph integrating multiple sources including Wikipedia, WordNet, and GeoNames.",
+            "aliases": [
+                "Yago"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "babelnet",
+            "type": "DATASET",
+            "description": "A knowledge graph linking Wikipedia to WordNet.",
+            "aliases": [
+                "BabelNet"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "yago",
+            "type": "ALGORITHM",
+            "description": "A system that integrates multiple data sources to establish entity relations and conceptual associations.",
+            "aliases": [
+                "Yago"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "babelnet",
+            "type": "ALGORITHM",
+            "description": "A system that links Wikipedia to WordNet.",
+            "aliases": [
+                "BabelNet"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "wikipedia",
+            "type": "DATASET",
+            "description": "The largest multilingual Web encyclopedia.",
+            "aliases": [
+                "Wikipedia"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "wordnet",
+            "type": "DATASET",
+            "description": "A commonly used English-language computational dictionary.",
+            "aliases": [
+                "WordNet"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "geonames",
+            "type": "DATASET",
+            "description": "A geographic database used as a data source for entity relations.",
+            "aliases": [
+                "GeoNames"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "name": "apg",
+            "type": "ALGORITHM",
+            "description": "Adaptive prompt generation module used to generate generalized prompt words for KG construction tasks.",
+            "aliases": [
+                "APG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "imgpedia",
+            "type": "DATASET",
+            "description": "A dataset associating images and semantic knowledge for image understanding and computer vision.",
+            "aliases": [
+                "IMGpedia"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "accuracy",
+            "type": "METRIC",
+            "description": "Used to evaluate the performance of knowledge acquisition models and prompt engineering tasks.",
+            "aliases": [
+                "Accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "recall",
+            "type": "METRIC",
+            "description": "Used to measure the coverage of extracted entities in knowledge graph construction.",
+            "aliases": [
+                "Recall"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "fixed input length",
+            "type": "LIMITATION",
+            "description": "LLM constraint that impedes performance on extensive and diverse datasets.",
+            "aliases": [
+                "Fixed input length"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "domain adaptability",
+            "type": "LIMITATION",
+            "description": "The inability of current LLMs to easily adapt across different domains and manage ambiguity in real-world data.",
+            "aliases": [
+                "Domain Adaptability"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "adaptive prompt generation module apg",
+            "type": "ALGORITHM",
+            "description": "A module used to generate generalized prompt words and combine information extraction, relational semantic information addition, and KG normalization.",
+            "aliases": [
+                "Adaptive prompt generation module (APG)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "name": "llm-based relation prediction",
+            "type": "METHOD",
+            "description": "Predicting hidden relation information based on LLMs to improve schema layer triple matching accuracy.",
+            "aliases": [
+                "LLM-based relation prediction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "casrel",
+            "type": "ALGORITHM",
+            "description": "A cascading binary labeling framework for relation extraction.",
+            "aliases": [
+                "CasRel"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "attention graph neural network",
+            "type": "ALGORITHM",
+            "description": "A model capable of generalizing to zero-shot tasks for link prediction and entity classification.",
+            "aliases": [
+                "Attention graph neural network"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "spatio-temporal graph neural network",
+            "type": "ALGORITHM",
+            "description": "A model used to explicitly represent gaze interactions and infer atomic-level communication.",
+            "aliases": [
+                "Spatio-temporal graph neural network"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "matching accuracy",
+            "type": "METRIC",
+            "description": "The performance measure for schema layer triple matching.",
+            "aliases": [
+                "Matching accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "graph-based memory systems",
+            "type": "FUTURE_WORK",
+            "description": "Incorporating learnable controllers for memory management to dynamically adjust KG structure as new information is encountered.",
+            "aliases": [
+                "Graph-based memory systems"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "graph parsing neural networks gpnn",
+            "type": "ALGORITHM",
+            "description": "A framework that fuses structural knowledge and iteratively computes adjacency matrices and node labels.",
+            "aliases": [
+                "Graph Parsing Neural Networks (GPNN)"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "scinlp-kg",
+            "type": "METHOD",
+            "description": "A framework for constructing a large-scale NLP knowledge graph from the ACL paper collection.",
+            "aliases": [
+                "SciNLP-KG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "kg construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of generating relational triples and building knowledge graphs.",
+            "aliases": [
+                "KG construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "acl paper collection",
+            "type": "DATASET",
+            "description": "The collection of scientific papers used by SciNLP-KG to build an NLP knowledge graph.",
+            "aliases": [
+                "ACL paper collection"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "retraining dependency",
+            "type": "LIMITATION",
+            "description": "Many existing methods rely on model training/fine-tuning and require dataset re-ordering for different domains.",
+            "aliases": [
+                "Retraining dependency"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "adaptive prompt generation module",
+            "type": "ALGORITHM",
+            "description": "A component within ACKG-LLM used to redesign prompt words for improved parameter accuracy.",
+            "aliases": [
+                "Adaptive Prompt Generation Module",
+                "Adaptive prompt generation module"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                },
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 15,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "parameter accuracy",
+            "type": "METRIC",
+            "description": "A metric used to measure the quality of the constructed knowledge graph, particularly for industrial parameters.",
+            "aliases": [
+                "Parameter accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "prompt engineering",
+            "type": "METHOD",
+            "description": "Techniques for optimizing inputs to improve the accuracy of triple generation from LLMs.",
+            "aliases": [
+                "Prompt Engineering"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "mmlu",
+            "type": "DATASET",
+            "description": "Massive Multitask Language Understanding dataset used for benchmarking LLMs.",
+            "aliases": [
+                "MMLU"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "open-source llms",
+            "type": "ALGORITHM",
+            "description": "Six representative large language models evaluated for knowledge graph construction tasks.",
+            "aliases": [
+                "Open-source LLMs"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "high cost",
+            "type": "LIMITATION",
+            "description": "The expense associated with making a large number of calls to closed-source LLMs for KG construction.",
+            "aliases": [
+                "High Cost"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "name": "adaptive framework",
+            "type": "METHOD",
+            "description": "An adaptive framework embedded with LLM designed for construction tasks.",
+            "aliases": [
+                "Adaptive Framework"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "llm",
+            "type": "ALGORITHM",
+            "description": "Large Language Models with 7 billion and 13 billion parameters.",
+            "aliases": [
+                "LLM"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "38 domains",
+            "type": "DATASET",
+            "description": "A collection of 38 distinct domains used for evaluation.",
+            "aliases": [
+                "38 Domains"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "name": "inference accuracy",
+            "type": "METRIC",
+            "description": "The percentage measurement of model performance in knowledge graph tasks.",
+            "aliases": [
+                "Inference Accuracy",
+                "Inference accuracy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                },
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "context learning",
+            "type": "ALGORITHM",
+            "description": "A technique used by ACKG-LLM to utilize surrounding text and metadata for entity disambiguation.",
+            "aliases": [
+                "Context learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "manually designed prompt words",
+            "type": "LIMITATION",
+            "description": "Traditional reliance on manual prompts leads to high experimentation costs and potential semantic inconsistency.",
+            "aliases": [
+                "Manually designed prompt words"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "schema embedding",
+            "type": "LIMITATION",
+            "description": "Previous methods requiring schema embedding in prompts place high demands on LLM input window lengths.",
+            "aliases": [
+                "Schema embedding"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "input window limitation",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The challenge of embedding large schema layers into LLM prompts due to restricted input window lengths.",
+            "aliases": [
+                "Input window limitation"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "paddlespeech",
+            "type": "ALGORITHM",
+            "description": "Tool used for converting voice input data to text.",
+            "aliases": [
+                "PaddleSpeech",
+                "Paddlespeech"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 28,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "paddleocr",
+            "type": "ALGORITHM",
+            "description": "Tool used for converting PDF/image format data to text.",
+            "aliases": [
+                "PaddleOCR"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "structured semi-structured and unstructured data",
+            "type": "DATASET",
+            "description": "Diverse data formats supported as input for the extraction process.",
+            "aliases": [
+                "Structured, semi-structured and unstructured data"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "schema layer constraints",
+            "type": "LIMITATION",
+            "description": "The effectiveness of schema constraints is dependent on the scale and semantics of the schema layer itself.",
+            "aliases": [
+                "Schema layer constraints"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "vector similarity search",
+            "type": "METHOD",
+            "description": "A technique using cosine similarity to score and match relational semantic information between triples and schema relations.",
+            "aliases": [
+                "Vector similarity search"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "kgn stage",
+            "type": "ALGORITHM",
+            "description": "A two-stage process for constructing the knowledge graph schema layer by pre-encoding schema relational information.",
+            "aliases": [
+                "KGN stage"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "cosine similarity",
+            "type": "METRIC",
+            "description": "A mathematical formula used to calculate the angle between vector A and vector B to measure semantic similarity.",
+            "aliases": [
+                "Cosine similarity"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "name": "schema layer semantic information",
+            "type": "DATASET",
+            "description": "The standardized relational semantic information used to normalize and constrain triples during KG construction.",
+            "aliases": [
+                "Schema Layer Semantic Information"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "vector similarity",
+            "type": "METRIC",
+            "description": "Used to score and match initial triples against the schema layer to determine relational replacement.",
+            "aliases": [
+                "Vector Similarity"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "prompt engineering for diverse and adversarial prompt generation",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Generating expanded prompts that are diverse and adversarial using an LLM.",
+            "aliases": [
+                "Prompt engineering for diverse and adversarial prompt generation"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "llm-based prompt expansion",
+            "type": "METHOD",
+            "description": "Using an LLM to generate expanded prompts based on initial constraints.",
+            "aliases": [
+                "LLM-based prompt expansion"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "schema-constrained generation",
+            "type": "ALGORITHM",
+            "description": "The process of constraining LLM output to conform to specific data structures like lists, dictionaries, or strings.",
+            "aliases": [
+                "Schema-constrained generation"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "name": "ackg-llm framework",
+            "type": "METHOD",
+            "description": "A framework for knowledge graph construction and information extraction utilizing adaptive prompt generation via LLMs.",
+            "aliases": [
+                "ACKG-LLM framework"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "information extraction ie stage",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Extracting triples from text data using adaptive prompts.",
+            "aliases": [
+                "Information Extraction (IE) stage"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "additional relation ar stage",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Generating additional relational semantic information based on input triples.",
+            "aliases": [
+                "Additional Relation (AR) stage"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "knowledge graph normalization kgn stage",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Normalizing triples according to schema layer semantic information.",
+            "aliases": [
+                "Knowledge Graph Normalization (KGN) stage"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "labeling scores",
+            "type": "METRIC",
+            "description": "A scoring system where the LLM evaluates generated prompts based on specific labels to ensure effectiveness.",
+            "aliases": [
+                "Labeling scores"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "ranking",
+            "type": "ALGORITHM",
+            "description": "A component that sorts generated prompt samples based on scores to select the best one.",
+            "aliases": [
+                "Ranking"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "prompt selection",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The challenge of identifying the highest scoring generated prompt sample to optimize task performance.",
+            "aliases": [
+                "Prompt selection"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "name": "genie",
+            "type": "ALGORITHM",
+            "description": "A generative sequence-to-sequence model used as a representative baseline for KG construction.",
+            "aliases": [
+                "GenIE"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "precision",
+            "type": "METRIC",
+            "description": "Evaluation metric for triple extraction accuracy.",
+            "aliases": [
+                "Precision"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "f1 score",
+            "type": "METRIC",
+            "description": "The harmonic mean of precision and recall.",
+            "aliases": [
+                "F1 score"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "computational resources",
+            "type": "LIMITATION",
+            "description": "Limited availability necessitated a random selection of 1000 text data points for testing.",
+            "aliases": [
+                "Computational resources"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "mistral-7b-v02",
+            "type": "ALGORITHM",
+            "description": "The underlying LLM engine used in the ACKG-LLM framework.",
+            "aliases": [
+                "Mistral-7b-v0.2"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "bart model",
+            "type": "ALGORITHM",
+            "description": "A traditional pre-trained model used for knowledge graph construction comparisons.",
+            "aliases": [
+                "BART model"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "name": "automatic kg construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "Constructing knowledge graphs using large language models and prompt engineering.",
+            "aliases": [
+                "Automatic KG construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "precision recall f1 score",
+            "type": "METRIC",
+            "description": "Performance metrics used to evaluate triple extraction accuracy.",
+            "aliases": [
+                "Precision, Recall, F1 score"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "illusion problem",
+            "type": "LIMITATION",
+            "description": "A persistent issue where large language models relying on prompt engineering generate incorrect information.",
+            "aliases": [
+                "Illusion problem"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "self-checking error correction",
+            "type": "FUTURE_WORK",
+            "description": "A promising approach to mitigate the illusion problem in large language models.",
+            "aliases": [
+                "Self-checking error correction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "triple extraction task",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of extracting triples from text to construct knowledge graphs.",
+            "aliases": [
+                "Triple extraction task"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "adaptive prompt generation module",
+            "type": "METHOD",
+            "description": "A module designed to adaptively generate prompts to improve task relevance and performance.",
+            "aliases": [
+                "Adaptive prompt generation module"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "ackg-llm",
+            "type": "ALGORITHM",
+            "description": "A framework that utilizes large language models to unify the construction of knowledge graphs in different domains.",
+            "aliases": [
+                "ACKG-LLM"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "performance improvement",
+            "type": "RESULT",
+            "description": "The adaptive prompt generation module improves triple extraction performance by 1% to 2%.",
+            "aliases": [
+                "Performance improvement"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "manual prompt design",
+            "type": "LIMITATION",
+            "description": "Manually designed tips rely on professional experience and lack a unified evaluation standard.",
+            "aliases": [
+                "Manual prompt design"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "name": "mistral-7b-v03",
+            "type": "ALGORITHM",
+            "description": "A specific version of the Mistral language model with a defined vocabulary size.",
+            "aliases": [
+                "Mistral-7B-v0.3"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "page_number": 9
+                },
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "inference overhead",
+            "type": "METRIC",
+            "description": "The computational cost and time required during the inference phase.",
+            "aliases": [
+                "Inference Overhead"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "non-manual prompt engineering",
+            "type": "LIMITATION",
+            "description": "The construction of knowledge graphs using LLMs currently relies on manual prompt engineering.",
+            "aliases": [
+                "Non-manual prompt engineering"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "generalization to other tasks",
+            "type": "FUTURE_WORK",
+            "description": "Exploring the application of ACKG-LLM to other knowledge graph-related tasks.",
+            "aliases": [
+                "Generalization to other tasks"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "non-manual prompt engineering",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The challenge of automating prompt creation for LLM-based knowledge graph construction.",
+            "aliases": [
+                "Non-manual prompt engineering"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "adaptive prompt generation apg module",
+            "type": "ALGORITHM",
+            "description": "A component within ACKG-LLM responsible for dynamically adjusting prompts.",
+            "aliases": [
+                "Adaptive Prompt Generation (APG) module"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "knowledge reasoning",
+            "type": "FUTURE_WORK",
+            "description": "Extending ACKG-LLM to include question-answering based on existing knowledge graphs.",
+            "aliases": [
+                "Knowledge reasoning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "end-to-end kg construction framework",
+            "type": "FUTURE_WORK",
+            "description": "Developing a unified, end-to-end framework for knowledge graph construction.",
+            "aliases": [
+                "End-to-end KG construction framework"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "multi-modal model integration",
+            "type": "FUTURE_WORK",
+            "description": "Integrating models like CLIP and ChatGPT-4o to improve framework generality.",
+            "aliases": [
+                "Multi-modal model integration"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "hybrid expert strategy",
+            "type": "FUTURE_WORK",
+            "description": "Embedding small models with large models to reduce memory usage.",
+            "aliases": [
+                "Hybrid expert strategy"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "low-resource kg construction",
+            "type": "FUTURE_WORK",
+            "description": "Developing techniques for data-scarce domains using data augmentation and hypergraph representations.",
+            "aliases": [
+                "Low-resource KG construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "domain-specific prompt adjustments",
+            "type": "METHOD",
+            "description": "Technique utilizing lightweight adjustments to prompts tailored for specific domains.",
+            "aliases": [
+                "Domain-specific prompt adjustments"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 24,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "few-shot learning",
+            "type": "ALGORITHM",
+            "description": "A machine learning approach where a model learns from a small number of in-domain examples.",
+            "aliases": [
+                "Few-shot learning"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 24,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "improving relevance of model outputs",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The goal of enhancing the accuracy and context-sensitivity of model responses without extensive fine-tuning.",
+            "aliases": [
+                "Improving relevance of model outputs"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 24,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "name": "pgd-gp",
+            "type": "ALGORITHM",
+            "description": "A Chinese named entity recognition model used for constructing a food safety standard knowledge graph.",
+            "aliases": [
+                "PGD-GP"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "food safety standard knowledge graph construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of building a knowledge graph specifically for food safety standards.",
+            "aliases": [
+                "Food safety standard knowledge graph construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "relational triple extraction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of identifying entities and the relationships between them in unstructured text.",
+            "aliases": [
+                "Relational triple extraction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "bidirectional framework",
+            "type": "METHOD",
+            "description": "A specific architectural approach used for relational triple extraction.",
+            "aliases": [
+                "Bidirectional framework"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "cascade binary tagging framework",
+            "type": "METHOD",
+            "description": "A framework designed to handle relational triple extraction tasks.",
+            "aliases": [
+                "Cascade binary tagging framework"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "comet",
+            "type": "ALGORITHM",
+            "description": "Commonsense transformers model used for automatic knowledge graph construction.",
+            "aliases": [
+                "COMET"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "textrunner",
+            "type": "ALGORITHM",
+            "description": "A system for open information extraction on the web.",
+            "aliases": [
+                "TextRunner"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "knowitall",
+            "type": "ALGORITHM",
+            "description": "A system for web-scale information extraction.",
+            "aliases": [
+                "KnowItAll"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "generative knowledge graph construction",
+            "type": "RESEARCH_PROBLEM",
+            "description": "The task of using generative models to build knowledge graphs.",
+            "aliases": [
+                "Generative knowledge graph construction"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "relationprompt",
+            "type": "ALGORITHM",
+            "description": "A method leveraging prompts to generate synthetic data for zero-shot relation triplet extraction.",
+            "aliases": [
+                "RelationPrompt"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "instructie",
+            "type": "DATASET",
+            "description": "A bilingual instruction-based information extraction dataset.",
+            "aliases": [
+                "Instructie"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "llm-tikg",
+            "type": "METHOD",
+            "description": "A framework for threat intelligence knowledge graph construction utilizing large language models.",
+            "aliases": [
+                "LLM-TIKG"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "codekgc",
+            "type": "ALGORITHM",
+            "description": "A code language model designed for generative knowledge graph construction.",
+            "aliases": [
+                "CodeKGC"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "prompt calibration",
+            "type": "METHOD",
+            "description": "A method for enhancing prompt optimization using synthetic boundary cases.",
+            "aliases": [
+                "Prompt calibration"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "prompt guided transformer",
+            "type": "METHOD",
+            "description": "A transformer-based model used for multi-task dense prediction.",
+            "aliases": [
+                "Prompt guided transformer"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "rebel",
+            "type": "ALGORITHM",
+            "description": "A method for relation extraction by end-to-end language generation.",
+            "aliases": [
+                "REBEL"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "mistral 7b",
+            "type": "ALGORITHM",
+            "description": "A large language model.",
+            "aliases": [
+                "Mistral 7B"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 28,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "name": "adaptive framework embedded with llm",
+            "type": "METHOD",
+            "description": "A framework utilizing Large Language Models to facilitate knowledge graph construction.",
+            "aliases": [
+                "Adaptive Framework Embedded with LLM"
+            ],
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 12
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "ACKG-LLM addresses the difficulties in semantic understanding and precision in automatic KG construction.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                },
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "triple extraction semantic embedding and normalization",
+            "target_type": "ALGORITHM",
+            "description": "The framework utilizes this unified pipeline to perform its task.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "rebel",
+            "target_type": "DATASET",
+            "description": "The framework was tested using the REBEL dataset.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "EVALUATED_ON",
+            "target": "wiki-nre",
+            "target_type": "DATASET",
+            "description": "The framework was tested using the WiKi-NRE dataset.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                },
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "llm input length constraints",
+            "target_type": "LIMITATION",
+            "description": "The framework provides an adaptive approach to manage challenges in LLM integration.",
+            "sources": [
+                {
+                    "chunk_id": 1,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "top-down kg construction",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "knowledge graph kg construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "One of the two primary categories for constructing knowledge graphs.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "bottom-up kg construction",
+            "source_type": "METHOD",
+            "relation": "PART_OF",
+            "target": "knowledge graph kg construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "One of the two primary categories for constructing knowledge graphs.",
+            "sources": [
+                {
+                    "chunk_id": 2,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "yago",
+            "source_type": "DATASET",
+            "relation": "USES",
+            "target": "wikipedia",
+            "target_type": "DATASET",
+            "description": "Yago integrates Wikipedia as a data source.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "yago",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "wikipedia",
+            "target_type": "DATASET",
+            "description": "Yago integrates Wikipedia as a data source.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "yago",
+            "source_type": "DATASET",
+            "relation": "USES",
+            "target": "wordnet",
+            "target_type": "DATASET",
+            "description": "Yago integrates WordNet as a data source.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "yago",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "wordnet",
+            "target_type": "DATASET",
+            "description": "Yago integrates WordNet as a data source.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "yago",
+            "source_type": "DATASET",
+            "relation": "USES",
+            "target": "geonames",
+            "target_type": "DATASET",
+            "description": "Yago integrates GeoNames as a data source.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "yago",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "geonames",
+            "target_type": "DATASET",
+            "description": "Yago integrates GeoNames as a data source.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "babelnet",
+            "source_type": "DATASET",
+            "relation": "LINKS",
+            "target": "wikipedia",
+            "target_type": "DATASET",
+            "description": "BabelNet connects Wikipedia to WordNet.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "babelnet",
+            "source_type": "ALGORITHM",
+            "relation": "LINKS",
+            "target": "wikipedia",
+            "target_type": "DATASET",
+            "description": "BabelNet connects Wikipedia to WordNet.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "babelnet",
+            "source_type": "DATASET",
+            "relation": "LINKS",
+            "target": "wordnet",
+            "target_type": "DATASET",
+            "description": "BabelNet connects Wikipedia to WordNet.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "babelnet",
+            "source_type": "ALGORITHM",
+            "relation": "LINKS",
+            "target": "wordnet",
+            "target_type": "DATASET",
+            "description": "BabelNet connects Wikipedia to WordNet.",
+            "sources": [
+                {
+                    "chunk_id": 3,
+                    "page_number": 1
+                }
+            ]
+        },
+        {
+            "source": "apg",
+            "source_type": "ALGORITHM",
+            "relation": "COMPONENT_OF",
+            "target": "ackg-llm",
+            "target_type": "METHOD",
+            "description": "The adaptive prompt generation module is a sub-module of the ACKG-LLM framework.",
+            "sources": [
+                {
+                    "chunk_id": 4,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "adaptive prompt generation module apg",
+            "target_type": "ALGORITHM",
+            "description": "The ACKG-LLM framework employs the APG module to unify and execute construction subtasks.",
+            "sources": [
+                {
+                    "chunk_id": 5,
+                    "page_number": 2
+                }
+            ]
+        },
+        {
+            "source": "llm-based relation prediction",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "matching accuracy",
+            "target_type": "METRIC",
+            "description": "Predicting hidden relation information leads to improved accuracy of matching schema layer triples.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "llm-based relation prediction",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "This method is applied to knowledge graph construction tasks.",
+            "sources": [
+                {
+                    "chunk_id": 6,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "retraining dependency",
+            "target_type": "LIMITATION",
+            "description": "ACKG-LLM enables seamless application across domains without extensive retraining.",
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "adaptive prompt generation module",
+            "source_type": "ALGORITHM",
+            "relation": "IMPROVES",
+            "target": "parameter accuracy",
+            "target_type": "METRIC",
+            "description": "Redesigning prompt words improves the accuracy of relevant parameters in the knowledge graph.",
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "scinlp-kg",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "acl paper collection",
+            "target_type": "DATASET",
+            "description": "SciNLP-KG constructs a knowledge graph from the ACL paper collection.",
+            "sources": [
+                {
+                    "chunk_id": 7,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "mmlu",
+            "source_type": "DATASET",
+            "relation": "USED_TO_EVALUATE",
+            "target": "open-source llms",
+            "target_type": "ALGORITHM",
+            "description": "The MMLU dataset was used to measure the performance of six open-source LLMs.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "prompt engineering",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Optimization of prompts improves the construction accuracy of knowledge graphs.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "high cost",
+            "source_type": "LIMITATION",
+            "relation": "LIMITS",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The high cost of using closed-source LLMs hinders the practical construction of KGs.",
+            "sources": [
+                {
+                    "chunk_id": 8,
+                    "page_number": 3
+                }
+            ]
+        },
+        {
+            "source": "adaptive framework",
+            "source_type": "METHOD",
+            "relation": "APPLIES",
+            "target": "llm",
+            "target_type": "ALGORITHM",
+            "description": "The framework utilizes LLMs to perform construction.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "llm",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "38 domains",
+            "target_type": "DATASET",
+            "description": "LLMs are tested across 38 domains.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "inference accuracy",
+            "source_type": "METRIC",
+            "relation": "MEASURES",
+            "target": "llm",
+            "target_type": "ALGORITHM",
+            "description": "The accuracy metric is used to evaluate the inference capability of the models.",
+            "sources": [
+                {
+                    "chunk_id": 9,
+                    "page_number": 4
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "kg construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "ACKG-LLM improves accuracy and versatility in building knowledge graphs.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "adaptive prompt generation module",
+            "target_type": "ALGORITHM",
+            "description": "The framework utilizes this module to automatically generate prompts.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                },
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                },
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "context learning",
+            "target_type": "ALGORITHM",
+            "description": "The framework employs context learning to disambiguate entities and improve triple construction.",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "input window limitation",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "ACKG-LLM avoids embedding the entire schema layer in the prompt to bypass input window constraints.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "PROCESSES",
+            "target": "structured semi-structured and unstructured data",
+            "target_type": "DATASET",
+            "description": "The framework accepts these data formats as input for knowledge graph construction.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "paddlespeech",
+            "source_type": "ALGORITHM",
+            "relation": "SUPPORTS",
+            "target": "ackg-llm",
+            "target_type": "METHOD",
+            "description": "Provides data conversion services for the IE stage of the framework.",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "kgn stage",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "vector similarity search",
+            "target_type": "METHOD",
+            "description": "The KGN stage utilizes vector similarity search to match triples with schema relations.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "vector similarity search",
+            "source_type": "METHOD",
+            "relation": "MEASURES",
+            "target": "cosine similarity",
+            "target_type": "METRIC",
+            "description": "Vector similarity search employs the cosine similarity metric to quantify the match between vectors.",
+            "sources": [
+                {
+                    "chunk_id": 12,
+                    "page_number": 5
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The framework aims to improve the construction of knowledge graphs under schema layer constraints.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "vector similarity",
+            "source_type": "METRIC",
+            "relation": "EVALUATES",
+            "target": "schema layer semantic information",
+            "target_type": "DATASET",
+            "description": "Vector similarity is used to compare initial triples against schema layer information to perform normalization.",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "llm-based prompt expansion",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "prompt engineering for diverse and adversarial prompt generation",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The method is employed to generate diverse and adversarial prompts.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "schema-constrained generation",
+            "source_type": "ALGORITHM",
+            "relation": "ENABLES",
+            "target": "llm-based prompt expansion",
+            "target_type": "METHOD",
+            "description": "The algorithm ensures the generated prompts follow specific output formats.",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "page_number": 6
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm framework",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "adaptive prompt generation module",
+            "target_type": "ALGORITHM",
+            "description": "The framework employs the module to manage generalization data generation tasks across different stages.",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "ranking",
+            "source_type": "ALGORITHM",
+            "relation": "USED_BY",
+            "target": "ackg-llm",
+            "target_type": "METHOD",
+            "description": "The ranking component is used within the ACKG-LLM framework to select optimal prompts.",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "page_number": 7
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "OUTPERFORMS",
+            "target": "genie",
+            "target_type": "ALGORITHM",
+            "description": "ACKG-LLM achieved higher precision, recall, and F1 scores than GenIE on REBEL and Wiki-NRE.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "mistral-7b-v02",
+            "target_type": "ALGORITHM",
+            "description": "The framework utilizes Mistral-7b-v0.2 as the engine for all components.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "precision",
+            "source_type": "METRIC",
+            "relation": "MEASURES",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Metrics evaluate the quality of triples generated during construction.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "rebel",
+            "source_type": "DATASET",
+            "relation": "EVALUATES",
+            "target": "ackg-llm",
+            "target_type": "METHOD",
+            "description": "REBEL is used as a benchmark dataset to measure ACKG-LLM performance.",
+            "sources": [
+                {
+                    "chunk_id": 17,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "OUTPERFORMS",
+            "target": "bart model",
+            "target_type": "ALGORITHM",
+            "description": "ACKG-LLM demonstrates stronger semantic understanding and knowledge breadth compared to BART-based models.",
+            "sources": [
+                {
+                    "chunk_id": 18,
+                    "page_number": 8
+                }
+            ]
+        },
+        {
+            "source": "adaptive prompt generation module",
+            "source_type": "ALGORITHM",
+            "relation": "IMPROVES",
+            "target": "ackg-llm",
+            "target_type": "METHOD",
+            "description": "The module improves the precision, recall, and F1 scores for both exact and partial extraction methods within the framework.",
+            "sources": [
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "SUFFERS_FROM",
+            "target": "illusion problem",
+            "target_type": "LIMITATION",
+            "description": "The framework, like other LLM-based approaches, faces the illusion problem.",
+            "sources": [
+                {
+                    "chunk_id": 19,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "adaptive prompt generation module",
+            "source_type": "ALGORITHM",
+            "relation": "IMPROVES",
+            "target": "performance improvement",
+            "target_type": "RESULT",
+            "description": "The module enhances precision, recall, and F1 scores in triple extraction.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "adaptive prompt generation module",
+            "source_type": "METHOD",
+            "relation": "IMPROVES",
+            "target": "performance improvement",
+            "target_type": "RESULT",
+            "description": "The module enhances precision, recall, and F1 scores in triple extraction.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "adaptive prompt generation module",
+            "target_type": "METHOD",
+            "description": "ACKG-LLM integrates the adaptive prompt generation module to improve task relevance.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "adaptive prompt generation module",
+            "target_type": "ALGORITHM",
+            "description": "ACKG-LLM integrates the adaptive prompt generation module to improve task relevance.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "adaptive prompt generation module",
+            "target_type": "METHOD",
+            "description": "ACKG-LLM integrates the adaptive prompt generation module to improve task relevance.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_ON",
+            "target": "rebel",
+            "target_type": "DATASET",
+            "description": "The framework's performance was tested using the REBEL dataset.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "manual prompt design",
+            "source_type": "LIMITATION",
+            "relation": "CONTRASTS_WITH",
+            "target": "adaptive prompt generation module",
+            "target_type": "ALGORITHM",
+            "description": "The module addresses the lack of standardized metrics in manual prompt design.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "manual prompt design",
+            "source_type": "LIMITATION",
+            "relation": "CONTRASTS_WITH",
+            "target": "adaptive prompt generation module",
+            "target_type": "METHOD",
+            "description": "The module addresses the lack of standardized metrics in manual prompt design.",
+            "sources": [
+                {
+                    "chunk_id": 20,
+                    "page_number": 9
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "rebel",
+            "target_type": "DATASET",
+            "description": "ACKG-LLM is evaluated on the REBEL dataset.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "APPLIES_TO",
+            "target": "rebel",
+            "target_type": "DATASET",
+            "description": "ACKG-LLM is evaluated on the REBEL dataset.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "APPLIES_TO",
+            "target": "wiki-nre",
+            "target_type": "DATASET",
+            "description": "ACKG-LLM is evaluated on the WiKi-NRE dataset.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "APPLIES_TO",
+            "target": "wiki-nre",
+            "target_type": "DATASET",
+            "description": "ACKG-LLM is evaluated on the WiKi-NRE dataset.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "HAS_LIMITATION",
+            "target": "inference overhead",
+            "target_type": "METRIC",
+            "description": "ACKG-LLM consumes high computational overhead due to multiple LLMs and multi-stage pipelines.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "HAS_LIMITATION",
+            "target": "inference overhead",
+            "target_type": "METRIC",
+            "description": "ACKG-LLM consumes high computational overhead due to multiple LLMs and multi-stage pipelines.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "mistral-7b-v03",
+            "source_type": "ALGORITHM",
+            "relation": "EVALUATED_BY",
+            "target": "f1 score",
+            "target_type": "METRIC",
+            "description": "The performance of Mistral-7B-v0.3 is measured using the F1 score.",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "adaptive prompt generation apg module",
+            "target_type": "ALGORITHM",
+            "description": "ACKG-LLM utilizes the APG module to generate prompts.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "USES",
+            "target": "adaptive prompt generation apg module",
+            "target_type": "ALGORITHM",
+            "description": "ACKG-LLM utilizes the APG module to generate prompts.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "non-manual prompt engineering",
+            "target_type": "LIMITATION",
+            "description": "The method aims to reduce manual effort in prompt engineering.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "non-manual prompt engineering",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The method aims to reduce manual effort in prompt engineering.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "ADDRESSES",
+            "target": "non-manual prompt engineering",
+            "target_type": "LIMITATION",
+            "description": "The method aims to reduce manual effort in prompt engineering.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "ADDRESSES",
+            "target": "non-manual prompt engineering",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The method aims to reduce manual effort in prompt engineering.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "AIMS_TO_EXPAND_TO",
+            "target": "knowledge reasoning",
+            "target_type": "FUTURE_WORK",
+            "description": "The researchers plan to extend the framework to handle knowledge reasoning tasks.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "AIMS_TO_EXPAND_TO",
+            "target": "knowledge reasoning",
+            "target_type": "FUTURE_WORK",
+            "description": "The researchers plan to extend the framework to handle knowledge reasoning tasks.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "METHOD",
+            "relation": "AIMS_TO_INTEGRATE",
+            "target": "multi-modal model integration",
+            "target_type": "FUTURE_WORK",
+            "description": "The framework will incorporate multi-modal models to improve generality.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "ackg-llm",
+            "source_type": "ALGORITHM",
+            "relation": "AIMS_TO_INTEGRATE",
+            "target": "multi-modal model integration",
+            "target_type": "FUTURE_WORK",
+            "description": "The framework will incorporate multi-modal models to improve generality.",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "domain-specific prompt adjustments",
+            "source_type": "METHOD",
+            "relation": "USES",
+            "target": "few-shot learning",
+            "target_type": "ALGORITHM",
+            "description": "The method employs few-shot learning to achieve prompt adjustments.",
+            "sources": [
+                {
+                    "chunk_id": 24,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "domain-specific prompt adjustments",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "improving relevance of model outputs",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The technique is proposed as a solution to enhance output relevance.",
+            "sources": [
+                {
+                    "chunk_id": 24,
+                    "page_number": 10
+                }
+            ]
+        },
+        {
+            "source": "pgd-gp",
+            "source_type": "ALGORITHM",
+            "relation": "SOLVES",
+            "target": "food safety standard knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "PGD-GP is a model developed to aid in the construction of a food safety standard knowledge graph.",
+            "sources": [
+                {
+                    "chunk_id": 25,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "bidirectional framework",
+            "source_type": "METHOD",
+            "relation": "APPLIED_TO",
+            "target": "relational triple extraction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The bidirectional framework is a method used for relational triple extraction.",
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "cascade binary tagging framework",
+            "source_type": "METHOD",
+            "relation": "APPLIED_TO",
+            "target": "relational triple extraction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The cascade binary tagging framework is used for the relational triple extraction task.",
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "comet",
+            "source_type": "ALGORITHM",
+            "relation": "APPLIED_TO",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "COMET is used for automatic knowledge graph construction.",
+            "sources": [
+                {
+                    "chunk_id": 26,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "relationprompt",
+            "source_type": "ALGORITHM",
+            "relation": "SOLVES",
+            "target": "generative knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Uses prompts to generate data for relation triplet extraction.",
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "llm-tikg",
+            "source_type": "METHOD",
+            "relation": "SOLVES",
+            "target": "generative knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Constructs threat intelligence knowledge graphs.",
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "codekgc",
+            "source_type": "ALGORITHM",
+            "relation": "SOLVES",
+            "target": "generative knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "Uses code language models to automate KGC.",
+            "sources": [
+                {
+                    "chunk_id": 27,
+                    "page_number": 11
+                }
+            ]
+        },
+        {
+            "source": "adaptive framework embedded with llm",
+            "source_type": "METHOD",
+            "relation": "ADDRESSES",
+            "target": "knowledge graph construction",
+            "target_type": "RESEARCH_PROBLEM",
+            "description": "The framework is designed to solve the problem of knowledge graph construction.",
+            "sources": [
+                {
+                    "chunk_id": 29,
+                    "page_number": 12
+                }
+            ]
+        }
+    ],
+    "validation_summary": {
+        "total_entities": 165,
+        "unique_entities": 117,
+        "total_relationships": 75,
+        "unique_relationships": 86,
+        "invalid_entities": 0,
+        "invalid_relationships": 0
+    }
+}
